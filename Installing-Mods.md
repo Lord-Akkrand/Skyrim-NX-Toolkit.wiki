@@ -22,7 +22,7 @@
 **Example:**
 
 ![skyrim.ini](https://i.imgur.com/LEzAOXp.png)
-[Can't see? Click me.](https://i.imgur.com/LEzAOXp.png)
+[Can't see? Click me](https://i.imgur.com/LEzAOXp.png)
 
 - Inside of `skyrim_xx.ini` you will add all `- Textures.bsa, - Voices.bsa` into line `sResourceArchiveList2` and replicate what you did above
 
