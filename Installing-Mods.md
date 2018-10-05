@@ -1,11 +1,17 @@
 
 **1: Setup:**
 
-- Download the LayeredFS/.ini structure [here](https://github.com/Doodlezoid/Skyrim-NX-Setup), extract and copy **atmosphere** to the root of your SD Card. The file structure should look like this: `SD:/atmosphere/titles/01000A10041EA000/romfs` will contain your .ini files and `SD:/atmosphere/titles/01000A10041EA000/romfs/data` will contain your .esp and .bsa files
+- Download the LayeredFS/.ini structure [here](https://github.com/Doodlezoid/Skyrim-NX-Setup), extract and copy **atmosphere** to the root of your SD Card. The file structure should look like this: `SD:/atmosphere/titles/01000A10041EA000/romfs` will contain your .ini files and `SD:/atmosphere/titles/01000A10041EA000/romfs/Data` will contain your .esp and .bsa files
 
-- Once you've download your mods drag and drop your .esp and .bsa files into `SD:/atmosphere/titles/01000A10041EA000/romfs/data`
+- Once you've download your mods drag and drop your .esp and .bsa files into `SD:/atmosphere/titles/01000A10041EA000/romfs/Data`
 
-- **_If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS_**
+- **_If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS, but please not we won't offer any further support for either of these CFWs
+
+- Atmosphere is currently the only CFW that natively implements protections against crashes. It has a module that, instead of saving any crash reports to the system, which will be sent to Nintendo, even with that option disabled in your Settings, it dumps them to the SD, where Nintendo never knows it even crashed. 
+
+- ReiNX on the other hand, does not have this. As well as their decision to not have everything drag and drop ready, it requires extra steps just to enable LayeredFS, this is from Rei himself. 
+
+- SXOS is just a mix up of random Atmosphere/ReiNX code, with a bunch of homebrew projects, taken, closed sourced, and sold to you, which is illegal and license breaking, which is also why they chose to use China as their "home" because China doesn't care about that, sadly_**
 
 **2: Configuring Skyrim.ini and Skyrim_XX.ini:**
 
