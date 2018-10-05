@@ -7,7 +7,7 @@
 
 The Data folder is case-sensitive. It MUST be capital D "Data", NOT "data"
 
-If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS, but **we won't offer any further support for either of these CFWs**:
+If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS. **We won't offer any further support for either of these CFWs**:
 
 - Atmosphere is currently the only CFW that natively implements protections against crashes. It has a module that, instead of saving any crash reports to the system, which will be sent to Nintendo, even with that option disabled in your Settings, it dumps them to the SD, where Nintendo never knows it even crashed. 
 
