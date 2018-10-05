@@ -7,13 +7,13 @@
 
 The Data folder is case-sensitive. It MUST be capital D "Data", NOT "data"
 
-- **_If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS, but please not we won't offer any further support for either of these CFWs
+If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS, but please note we won't offer any further support for either of these CFWs:
 
 - Atmosphere is currently the only CFW that natively implements protections against crashes. It has a module that, instead of saving any crash reports to the system, which will be sent to Nintendo, even with that option disabled in your Settings, it dumps them to the SD, where Nintendo never knows it even crashed. 
 
 - ReiNX on the other hand, does not have this. As well as their decision to not have everything drag and drop ready, it requires extra steps just to enable LayeredFS, this is from Rei himself. 
 
-- SXOS is just a mix up of random Atmosphere/ReiNX code, with a bunch of homebrew projects, taken, closed sourced, and sold to you, which is illegal and license breaking, which is also why they chose to use China as their "home" because China doesn't care about that, sadly_**
+- SXOS is just a mix up of random Atmosphere/ReiNX code, with a bunch of homebrew projects, taken, closed sourced, and sold to you, which is illegal and license breaking, which is also why they chose to use China as their "home" because China doesn't care about that, sadly
 
 **2: Configuring Skyrim.ini and Skyrim_XX.ini:**
 
