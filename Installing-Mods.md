@@ -5,6 +5,8 @@
 
 - Once you've download your mods drag and drop your .esp and .bsa files into `SD:/atmosphere/titles/01000A10041EA000/romfs/Data`
 
+The Data folder is case-sensitive. It MUST be capital D "Data", NOT "data"
+
 - **_If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS, but please not we won't offer any further support for either of these CFWs
 
 - Atmosphere is currently the only CFW that natively implements protections against crashes. It has a module that, instead of saving any crash reports to the system, which will be sent to Nintendo, even with that option disabled in your Settings, it dumps them to the SD, where Nintendo never knows it even crashed. 
