@@ -6,7 +6,7 @@ Pretty barebones right now, stay tuned for more!
  
 **Requirements:**
 
-- A Nintendo Switch with CFW and LayeredFS
+- A Nintendo Switch with Atmosphère CFW in LayeredFS Mode
 
 - A legitimate copy of Skyrim on your Nintendo Switch. Either physical or digital, it doesn't matter
 
