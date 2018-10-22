@@ -16,4 +16,4 @@ Pretty barebones right now, stay tuned for more!
 
 [Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch)
 
-https://discordapp.com/api/guilds/468483390937759764/widget.json
+<iframe src="https://discordapp.com/widget?id=468483390937759764&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
