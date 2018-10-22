@@ -2,5 +2,5 @@
 
 The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-date, however it requires [Python 3.x](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. It's bleeding edge, so therefore **may have issues**
 
-To convert mods, put all the mods you want converted into one folder and then drag and drop that folder onto Convert_Mods.bat . With any luck the mods are good to go
+To convert mods, put all the mods you want converted into one folder and then drag and drop that folder onto _Convert_Mods.bat_. With any luck the mods are good to go
 
