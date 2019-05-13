@@ -4,7 +4,7 @@ Skyrim NX Toolkit requires Windows
 
 The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-date, however it requires [Python 3.x](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. It's bleeding edge, so therefore **may have issues**
 
-To convert mods:
+How to convert mods:
 
 -Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
 
