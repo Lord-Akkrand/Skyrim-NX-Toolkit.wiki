@@ -8,7 +8,7 @@ To convert mods:
 
 -Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
 
--Drag and drop the mod you want to convert into `HereIsMyMod`. (.BSA, .ESP, Textures, Meshes, Scripts, Sounds, Interface, Music, Seq, etc.) Literally everything. **(Do not rename any mod files or any .esp files inside of `HereIsMyMod`.)**
+-Drag and drop the mod you want to convert into `HereIsMyMod`. (.BSA, .ESP, Textures, Meshes, Scripts, Sounds, Interface, Music, Seq, etc.) **Do not rename any mod files or any .esp files inside of `HereIsMyMod`.**
 
 -Open up command prompt, type `CD` to change directory to the toolkit. Example: `CD C:\Users\Michael\Desktop\Toolkit`.
 
