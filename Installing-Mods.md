@@ -27,6 +27,8 @@ If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS respecti
 
 - Inside of `skyrim.ini` you will also add your `- Meshes.bsa, - Sounds.bsa, - Scripts.bsa, - Misc.bsa, - Animations.bsa` to line `sResourceArchiveList`. Make sure to add `.bsa` extension followed by a `,` to separate every `.bsa` file. The last `.bsa` should not have a `,`.
 
+**You must also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList`!**
+
 **Example:**
 
 ![skyrim.ini](https://i.imgur.com/LEzAOXp.png)
