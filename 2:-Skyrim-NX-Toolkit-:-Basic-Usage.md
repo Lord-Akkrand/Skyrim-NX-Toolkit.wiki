@@ -4,6 +4,14 @@ Skyrim NX Toolkit requires Windows
 
 The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-date, however it requires [Python 3.x](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. It's bleeding edge, so therefore **may have issues**
 
+There are further external tools that the toolkit will attempt to download if you don't have them in the `Utilities` directory, or that you must source yourself.
+These tools are:
+- `nvddsinfo.exe` <https://github.com/castano/nvidia-texture-tools/releases>
+- `textconv.exe` <https://github.com/Microsoft/DirectXTex/releases>
+- `texdiag.exe` <https://github.com/Microsoft/DirectXTex/releases>
+- `HavocBehaviourPostProcess.exe` is available from the Bethesda Creation Kit.  
+**It is necessary to convert any mod that has animations in it, and you are also required to have a 32-bit version of those animation files in order to perform that conversion. If you have the CK, you need to copy `Tools\HavokBehaviorPostProcessHavocBehaviourPostProcess.exe` to the `Utilities` directory in the Skyrim-NX-Toolkit. **
+
 How to convert mods:
 
 - Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
