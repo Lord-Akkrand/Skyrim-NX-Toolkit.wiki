@@ -4,7 +4,7 @@
 
 - Once you've download your mods drag and drop your .esm/.esp and your **converted** .bsa files into `SD:/atmosphere/titles/01000A10041EA000/romfs/Data`. **The Data folder is case-sensitive. It MUST be capital D "Data", NOT "data."**
 
-If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS respectively. **We only offer support for Atmosphere.**:
+If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS respectively. **We only offer support for Atmosphere.**
 
 **2: Configuring Skyrim.ini and Skyrim_XX.ini manually:**
 
