@@ -14,6 +14,7 @@ Getting started:
 **To find our what mods have .bsa click into the archive tab inside of Mod Organizer 2.**
 ![](https://i.imgur.com/yYnSJTM.png)
 **To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder".**
+
 ![](https://i.imgur.com/ZSlNZcB.png)
 - Restart Mod Organizer 2.
 - Now that your .bsa are fully extracted you can start preparing your load order, on the left side of Mod Organizer 2 start to organize your mods and **enable** them in the order that you want them to override one another. For example, I want Skyland to override Noble Skyrim so I put Skyland under Noble Skyrim.
