@@ -14,4 +14,4 @@ Pretty barebones right now, stay tuned for more!
 
 [Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch)
 
-[Discord](discord.gg/FhhfvVj)
+[Discord](https://discord.gg/FhhfvVj)
