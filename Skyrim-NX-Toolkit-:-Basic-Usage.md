@@ -6,7 +6,7 @@ The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-
 
 How to convert mods:
 
--Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
+- Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
 
 -Drag and drop the mod you want to convert into `HereIsMyMod`. (.BSA, .ESM, .ESP, Textures, Meshes, Scripts, Sounds, Interface, Music, Seq, etc.) **Do not rename any mod files or any .esp files inside of `HereIsMyMod`.**
 
