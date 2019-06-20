@@ -25,5 +25,3 @@ Below are the steps to manually configure your .ini files, you can manually do i
 - Inside of `skyrim_xx.ini` you will add all `- Textures.bsa, - Voices.bsa` into line `sResourceArchiveList2` and replicate what you did above.
 
 **[Example of Skyrim_en.ini](https://pastebin.com/geuXuBJM)**.
-
-**LOAD UP YOUR GAME AND PLAY!**
