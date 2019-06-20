@@ -56,8 +56,6 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 - As I mentioned above, we now need to take the contents from inside "Relinker Output" and drag it into your merged plugin folder. My .esp merge was named TutorialMerge.esp so my merge folder is called TutorialMerge. Take the content inside "Relinker Output" and move them inside of "TutorialMerge".
 
-- Breath, your merge is now complete! Lets add the TutorialMerge folder into your Mod Organizer 2 load order.
-
-- Inside of Mod Organizer 2 click the folder drop down and "Open Mods Folder", drag your Merged folder into this directory. Mine is named "TutorialMerge".
+- Breath, your merge is now complete! Lets add the TutorialMerge folder into your Mod Organizer 2 load order. Inside of Mod Organizer 2 click the folder drop down and "Open Mods Folder", drag your Merged folder into this directory.
 
 ![](https://i.imgur.com/ZSlNZcB.png)
