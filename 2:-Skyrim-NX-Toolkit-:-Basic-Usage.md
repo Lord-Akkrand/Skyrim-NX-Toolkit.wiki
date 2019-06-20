@@ -12,7 +12,7 @@ These tools are:
 - `HavocBehaviourPostProcess.exe` is available from the Bethesda Creation Kit.  
 **It is necessary to convert any mod that has animations in it, and you are also required to have a 32-bit version of those animation files in order to perform that conversion. If you have the CK, you need to copy `Tools\HavokBehaviorPostProcessHavocBehaviourPostProcess.exe` to the `Utilities` directory in the Skyrim-NX-Toolkit.**
 
-How to convert mods:
+**How to convert mods:**
 
 - Make a new folder inside your toolkit, name it whatever you want WITHOUT any spaces. Example: `HereIsMyMod`.
 
