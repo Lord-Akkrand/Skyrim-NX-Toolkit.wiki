@@ -44,6 +44,10 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
-- Select "Relink Scripts" at the bottom and let it run it process. 
+- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, locate this folder and keep an eye on it because we will need this soon.
 
 ![](https://i.imgur.com/qKVhAV7.png)
+
+- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process. It will generate a new folder with the same name as your merged .esp, this folder is located in the same directory as "Relinker Output".
+
+![](https://i.imgur.com/HC5RL4O.png)
