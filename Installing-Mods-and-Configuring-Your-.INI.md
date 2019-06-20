@@ -1,6 +1,6 @@
 **1: Installing Mods:**
 
-- Download the LayeredFS/.ini structure [here](https://github.com/Doodlezoid/Skyrim-NX-Setup), extract and copy **atmosphere** to the root of your SD Card. The file structure should look like this: `SD:/atmosphere/titles/01000A10041EA000/romfs` will contain your .ini files and `SD:/atmosphere/titles/01000A10041EA000/romfs/Data` will contain your .esp and .bsa files
+- Download the LayeredFS/.ini structure [here](https://github.com/Doodlezoid/Skyrim-NX-Setup), extract and copy **atmosphere** to the root of your SD Card. The file structure should look like this: `SD:/atmosphere/titles/01000A10041EA000/romfs` will contain your .ini files and `SD:/atmosphere/titles/01000A10041EA000/romfs/Data` will contain your .esp and .bsa files.
 
 - Once you've download your mods drag and drop your .esm/.esp and your **converted** .bsa files into `SD:/atmosphere/titles/01000A10041EA000/romfs/Data`. **The Data folder is case-sensitive. It MUST be capital D "Data", NOT "data."**
 
