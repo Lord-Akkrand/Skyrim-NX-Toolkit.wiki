@@ -42,6 +42,6 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 - Go to your "data" tab and click on "General Assets", **ensure "Copy General Assets" is unchecked** proceed with all your options by selecting "OK" at the bottom.
 
-![](https://i.imgur.com/qFPvCZP.png)
+![](https://i.imgur.com/HvaHUTX.png)
 
 
