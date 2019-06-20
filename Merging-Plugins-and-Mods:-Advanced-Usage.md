@@ -64,3 +64,21 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 - At the bottom of your load order you will now see your merged .esp along will all proper fixes. Enable this and keep this at the bottom of your load order so it overrides all necessary files.  
 
 ![](https://i.imgur.com/38KzFUU.png)
+
+- We are now ready for the last step of this section!
+
+- Go to your Mod Organizer 2 drop down and select "Explore Virtual Folder" and run it.
+
+![](https://i.imgur.com/nThuDaL.png)
+
+- Once this is open you will see a lot of files, the majority of these files are NOT needed. Select your **merged .esp** along with **interface, meshes, music, scripts, seq, sound and texture folders.** 
+
+![](https://i.imgur.com/ySgsPlL.png)
+
+- Go to Edit on the top and select **"copy to folder"**, copy everything into a new folder, name it whatever you want.
+
+![](https://i.imgur.com/6AF55zJ.png)
+
+- Locate the folder you created and move it to the inside of NX-Toolkit, it will contain ALL of your mods and .esp merged together!
+
+- You are done! Now use the toolkit to convert everything to Switch format by utilizing convert_mod. If you made it this far then you know what to do but if you're new to this then follow this guide **[here.]**(https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Skyrim-NX-Toolkit-:-Basic-Usage)
