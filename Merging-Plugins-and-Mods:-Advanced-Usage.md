@@ -59,3 +59,5 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 - Breath, your merge is now complete! Lets add the TutorialMerge folder into your Mod Organizer 2 load order. Inside of Mod Organizer 2 click the folder drop down and "Open Mods Folder", drag your Merged folder into this directory.
 
 ![](https://i.imgur.com/ZSlNZcB.png)
+
+- Restart Mod Organizer 2.
