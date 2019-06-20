@@ -10,13 +10,17 @@ Getting started:
 - Open Mod Organizer 2 and add zEdit to the drop down list.
 - Add zEdit to Mod Organizer 2.
 ![](https://i.imgur.com/zIQeNQf.png)
-- Download all the mods you want and use [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/) to extract all your **mod** .bsa into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** the .bsa files.
-- Restart Mod Organizer 2.
-- To confirm that you extracted all your .bsa files click into the archive tab inside of Mod Organizer 2, if you see any mods then you need to go back and extract those .bsa files then restart Mod Organizer 2 again.
+- Download all the mods you want and use [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/) to extract all your **mod** .bsa into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** the .bsa files. 
+**To find our what mods have .bsa click into the archive tab inside of Mod Organizer 2.**
 ![](https://i.imgur.com/yYnSJTM.png)
+**To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder".**
+![](https://i.imgur.com/ZSlNZcB.png)
+- Restart Mod Organizer 2.
+
 - Now that your .bsa are fully extracted you can start preparing your load order, on the left side of Mod Organizer 2 start to organize your mods and **enable** them in the order that you want them to override one another. For example, I want Skyland to override Noble Skyrim so I put Skyland under Noble Skyrim.
 ![](https://i.imgur.com/4vKVdkb.png)
 - Once you've finished your load order you will see all your .esm and .esp files on the right hand side, select the SORT button to allow LOOT to organize your .esm and .esp files in the best order.
 ![](https://i.imgur.com/p1oec96.png)
 - We are now ready to merge our .esp/.esm plugins together. Open zMerge from your drop down menu and run it.
+- Once zMerge is open
 
