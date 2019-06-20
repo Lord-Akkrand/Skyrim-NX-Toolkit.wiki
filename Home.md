@@ -12,6 +12,6 @@ Pretty barebones right now, stay tuned for more!
 
 **For ported mods and support:**
 
-[Discord](discord.gg/FhhfvVj)
-
 [Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch)
+
+[Discord](discord.gg/FhhfvVj)
