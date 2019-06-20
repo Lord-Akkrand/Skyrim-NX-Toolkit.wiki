@@ -3,6 +3,7 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 Prerequisites:
 - [Skyrim SE on PC.](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
 - [Mod Organizer 2 is recommended.](https://www.nexusmods.com/skyrimspecialedition/mods/6194?) 
+- [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/)
 - [zEdit by Mator.](https://github.com/z-edit/zedit/releases)
 
 Getting started:
