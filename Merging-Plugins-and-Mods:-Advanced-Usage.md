@@ -75,7 +75,7 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/ySgsPlL.png)
 
-- Go to Edit on the top and select **"copy to folder"**, copy everything into a new folder, name it whatever you want.
+- Go to Edit on the top and select **"copy to folder"**, copy everything into a new folder, name it whatever you want (ensure this new folder has no spaces in the name).
 
 ![](https://i.imgur.com/6AF55zJ.png)
 
