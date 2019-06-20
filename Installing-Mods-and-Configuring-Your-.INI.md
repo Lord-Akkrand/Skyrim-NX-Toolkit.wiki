@@ -24,10 +24,7 @@ Below are the steps to manually configure your .ini files, you can manually do i
 
 **You must also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList`!**
 
-**Example:**
-
-![skyrim.ini](https://i.imgur.com/LEzAOXp.png)
-[Can't see? Click here.](https://i.imgur.com/LEzAOXp.png)
+**[Example of Skyrim.ini](https://i.imgur.com/LEzAOXp.png)**
 
 - Inside of `skyrim_xx.ini` you will add all `- Textures.bsa, - Voices.bsa` into line `sResourceArchiveList2` and replicate what you did above.
 
