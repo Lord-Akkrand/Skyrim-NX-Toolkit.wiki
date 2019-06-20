@@ -36,7 +36,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/usCKT7r.png)
 
-- Go to the "plugins" tab and select all your .esm/.esp files. The default Skyrim .esm do not need to be selected.
+- Go to the "plugins" tab and select the .esm/.esp files you want to merge (I personally merge everything). The default Skyrim .esm files do not need to be selected.
 
 ![](https://i.imgur.com/hvi49ff.png)
 
