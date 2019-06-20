@@ -6,7 +6,7 @@
 
 If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS respectively. **We only offer support for Atmosphere.**
 
-**2: Configuring Skyrim.ini and Skyrim_XX.ini manually:**
+**2: Configuring Skyrim.ini and Skyrim_xx.ini manually:**
 
 Below are the steps to manually configure your .ini files, you can manually do it or utilize **[Load Order](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Load-Order)** to do it for you.
 
