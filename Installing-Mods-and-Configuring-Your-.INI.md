@@ -14,11 +14,7 @@ Below are the steps to manually configure your .ini files, you can manually do i
 
 - Navigate to `D:/atmosphere/titles/01000A10041EA000/romfs/` and open `skyrim.ini` and `skyrim_xx.ini` "xx" representing the language you use in game. For example, I have my language set to English so I will use skyrim_en.ini.
 
-- Inside of `skyrim.ini` you will add each .esp into lines `sTestFile1` through `sTestFile10`.
-
-**Example:**
-
-![skyrim.ini](https://i.imgur.com/6kpbCSb.png)
+- Inside of `skyrim.ini` you will add each .esm or .esp into lines `sTestFile1` through `sTestFile10`.
 
 - Inside of `skyrim.ini` you will also add your `- Meshes.bsa, - Sounds.bsa, - Scripts.bsa, - Misc.bsa, - Animations.bsa` to line `sResourceArchiveList`. Make sure to add `.bsa` extension followed by a `,` to separate every `.bsa` file. The last `.bsa` should not have a `,`.
 
