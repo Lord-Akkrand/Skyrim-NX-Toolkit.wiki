@@ -5,3 +5,7 @@ Prerequisites:
 - [Mod Organizer 2 is recommended.](https://www.nexusmods.com/skyrimspecialedition/mods/6194?) 
 - [zEdit by Mator.](https://github.com/z-edit/zedit/releases)
 
+Getting started:
+- Open Mod Organizer 2 and download [zEdit by Mator.](https://github.com/z-edit/zedit/releases)
+- Add zEdit to Mod Organizer 2.
+![](https://i.imgur.com/zIQeNQf.png)
