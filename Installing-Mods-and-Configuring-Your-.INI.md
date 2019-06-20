@@ -14,7 +14,7 @@ Below are the steps to manually configure your .ini files, you can manually do i
 
 - Inside of `skyrim.ini` you will add each .esm or .esp into lines `sTestFile1` through `sTestFile10`.
 
-- Inside of `skyrim.ini` you will also add your base .bsa to `sResourceArchiveList`, this .bsa does not a `-` after its name. You will also add `- Meshes.bsa, and - Animations.bsa` to line `sResourceArchiveList`. **You must also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList`!** 
+- Inside of `skyrim.ini` you will also add your base .bsa to `sResourceArchiveList`, this .bsa does not have a `-` after its name. You will also add `- Meshes.bsa, and - Animations.bsa` to line `sResourceArchiveList`. **You must also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList`!** 
 
 Make sure to add `.bsa` extension followed by a `,` to separate every `.bsa` file. The last `.bsa` should not have a `,`.
 
