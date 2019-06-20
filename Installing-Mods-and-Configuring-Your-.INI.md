@@ -10,7 +10,7 @@ If using ReiNX or SXOS, rename the "Atmosphere" folder to ReiNX or SXOS respecti
 
 **2: Configuring Skyrim.ini and Skyrim_XX.ini manually:**
 
-Below are the steps to manually configure your .ini files, you can manually do it or utilize [Load Order](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Load-Order) to do it for you.
+Below are the steps to manually configure your .ini files, you can manually do it or utilize **[Load Order]**(https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Load-Order) to do it for you.
 
 - Navigate to `D:/atmosphere/titles/01000A10041EA000/romfs/` and open `skyrim.ini` and `skyrim_xx.ini` "xx" representing the language you use in game. For example, I have my language set to English so I will use skyrim_en.ini.
 
