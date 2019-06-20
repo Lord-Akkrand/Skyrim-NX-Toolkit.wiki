@@ -61,3 +61,6 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 ![](https://i.imgur.com/ZSlNZcB.png)
 
 - Restart Mod Organizer 2.
+- At the bottom of your load order you will now see your merged .esp along will all proper fixes. Enable this and keep this at the bottom of your load order so it overrides all necessary files.  
+
+![](https://i.imgur.com/38KzFUU.png)
