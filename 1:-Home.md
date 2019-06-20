@@ -1,8 +1,6 @@
-![](https://i.imgur.com/ZIyU0ya.png)
-
 **Welcome to the Skyrim-NX-Toolkit wiki!**
 
-Pretty barebones right now, stay tuned for more!
+![](https://i.imgur.com/ZIyU0ya.png)
  
 **Requirements:**
 
