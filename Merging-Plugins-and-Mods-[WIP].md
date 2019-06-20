@@ -38,7 +38,7 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 - Go to the "plugins" tab and select all your .esm/.esp files. The default Skyrim .esm do not need to be selected.
 
-![](https://i.imgur.com/dUuQEA8.png)
+![](https://i.imgur.com/hvi49ff.png)
 
 - Go to your "data" tab and click on "General Assets", **ensure "Copy General Assets" is unchecked** proceed with all your options by selecting "OK" at the bottom.
 
