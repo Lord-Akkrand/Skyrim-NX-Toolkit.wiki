@@ -32,5 +32,11 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/vggFe3f.png)
 
+- Select "create merge", name your .esm/.esp merge and select the "clean" option on "merge method".
 
+![](https://i.imgur.com/usCKT7r.png)
+
+- Go to the "plugins" tab and select all your .esm/.esp files. The default Skyrim .esm do not need to be selected.
+
+![](https://i.imgur.com/dUuQEA8.png)
 
