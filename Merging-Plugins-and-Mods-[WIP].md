@@ -44,4 +44,6 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
+- Select "Relink Scripts" at the bottom and let it run it process. 
 
+![](https://i.imgur.com/sLAgc7z.png)
