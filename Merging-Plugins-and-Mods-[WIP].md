@@ -16,7 +16,6 @@ Getting started:
 **To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder".**
 ![](https://i.imgur.com/ZSlNZcB.png)
 - Restart Mod Organizer 2.
-
 - Now that your .bsa are fully extracted you can start preparing your load order, on the left side of Mod Organizer 2 start to organize your mods and **enable** them in the order that you want them to override one another. For example, I want Skyland to override Noble Skyrim so I put Skyland under Noble Skyrim.
 ![](https://i.imgur.com/4vKVdkb.png)
 - Once you've finished your load order you will see all your .esm and .esp files on the right hand side, select the SORT button to allow LOOT to organize your .esm and .esp files in the best order.
