@@ -12,11 +12,11 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/zIQeNQf.png)
 
-- Download all the mods you want and use [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/) to extract all your **mod** .bsa into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** the .bsa files. 
+- Download all the mods you want and use the archive section in Mod Organizer 2 to extract all your **mod** .bsa into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** the .bsa files. 
 
-**To find our what mods have .bsa click into the archive tab inside of Mod Organizer 2.**
-![](https://i.imgur.com/yYnSJTM.png)
-**To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder".**
+
+
+**To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder" then delete any .bsa files.**
 
 ![](https://i.imgur.com/ZSlNZcB.png)
 
