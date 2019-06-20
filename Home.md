@@ -10,8 +10,10 @@ Pretty barebones right now, stay tuned for more!
 
 - A legitimate copy of Skyrim on your Nintendo Switch. Either physical or digital, it doesn't matter
 
-**For ported mods and support:**
+**For ported and converted mods:**
 
 [Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch)
+
+**For support:**
 
 [Discord](https://discord.gg/FhhfvVj)
