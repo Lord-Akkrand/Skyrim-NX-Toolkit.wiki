@@ -1,4 +1,4 @@
-We are limited to 10 plugins in total, in order to get around this we need to merge plugins together. Optionally, you can merge all your mods together for a cleaner experience and load order.
+We are limited to 10 plugins in total (.esm/.esp), in order to get around this we need to merge plugins together. Optionally, you can merge all your mods together for a cleaner experience and load order.
 
 Prerequisites:
 - [Skyrim SE on PC.](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
