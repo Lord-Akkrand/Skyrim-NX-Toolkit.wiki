@@ -81,4 +81,4 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 - Locate the folder you created and move it to the inside of NX-Toolkit, it will contain ALL of your mods and .esp merged together!
 
-- You are done! Now use the toolkit to convert everything to Switch format by utilizing convert_mod. If you made it this far then you know what to do but if you're new to this then follow this guide **[here.]**(https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Skyrim-NX-Toolkit-:-Basic-Usage)
+- You are done! Now use the toolkit to convert everything to Switch format by utilizing convert_mod. If you made it this far then you know what to do but if you're new to this then follow this guide **[here.](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Skyrim-NX-Toolkit-:-Basic-Usage)**
