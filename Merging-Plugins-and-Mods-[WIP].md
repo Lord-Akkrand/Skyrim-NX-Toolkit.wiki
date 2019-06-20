@@ -3,7 +3,6 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 **Prerequisites:**
 - [Skyrim SE on PC.](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
 - [Mod Organizer 2 is recommended.](https://www.nexusmods.com/skyrimspecialedition/mods/6194?) 
-- [BAE.](https://www.nexusmods.com/skyrimspecialedition/mods/974/)
 - [zEdit by Mator.](https://github.com/z-edit/zedit/releases)
 
 **Getting started:**
@@ -12,11 +11,11 @@ We are limited to 10 plugins in total (.esm/.esp), in order to get around this w
 
 ![](https://i.imgur.com/zIQeNQf.png)
 
-- Download all the mods you want and use the archive section in Mod Organizer 2 to extract all your **mod** .bsa by simply right clicking, selecting extract and placing the extrated files into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** the .bsa files. 
+- Download all the mods you want and use the archive section in Mod Organizer 2 to extract all your **mod** .bsa by simply right clicking, selecting extract and placing the extracted files into the **same** directory of that particular mod. After you've extracted all your .bsa files then **delete** all the .bsa files. 
 
 ![](https://i.imgur.com/q4rleT8.png)
 
-**To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder" then delete any .bsa files.**
+**To easily get to your installed mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder" then delete all .bsa files.**
 
 ![](https://i.imgur.com/ZSlNZcB.png)
 
