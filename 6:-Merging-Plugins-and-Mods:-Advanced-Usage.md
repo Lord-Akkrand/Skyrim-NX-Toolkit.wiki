@@ -69,8 +69,6 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/38KzFUU.png)
 
-- We are now ready for the last step of this section!
-
 - Go to your Mod Organizer 2 drop down and select "Explore Virtual Folder" and run it.
 
 ![](https://i.imgur.com/nThuDaL.png)
