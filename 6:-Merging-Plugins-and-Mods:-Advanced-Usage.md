@@ -32,7 +32,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/y0BR1lw.png)
 
-Once zMerge is open select the "zMerge" option from the drop down and start session.
+- Once zMerge is open select the "zMerge" option from the drop down and start session.
 
 ![](https://i.imgur.com/vggFe3f.png)
 
