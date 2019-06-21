@@ -30,6 +30,8 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 - We are now ready to merge our .esp/.esm plugins together. Open zMerge from your drop down menu and run it. Once zMerge is open select the "zMerge" option from the drop down and start session.
 
+![](https://i.imgur.com/y0BR1lw.png)
+
 ![](https://i.imgur.com/vggFe3f.png)
 
 - Select "create merge", name your .esm/.esp merge and select the "clean" option on "merge method".
