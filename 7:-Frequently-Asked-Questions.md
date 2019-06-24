@@ -1,22 +1,16 @@
-
-
 **Q: How do I get CFW on my Switch?**
-
 **A:** Follow [this](https://switch.homebrew.guide/) guide.
 
 
 **Q: Does this work with a physical copy?**
-
 **A:** Yes, this works with both physical and digital.
 
 
 **Q: Do SKSE mods work?**
-
 **A:** No and they never will.
 
 
 **Q: Does MCM work?**
-
 **A:** No, that requires SKSE.
 
 
