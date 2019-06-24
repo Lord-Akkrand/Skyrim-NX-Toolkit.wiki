@@ -1,6 +1,6 @@
 
 
-> **Q:** How do I get CFW on my Switch?
+**Q:** How do I get CFW on my Switch?
 
 **A:** Follow [this](https://switch.homebrew.guide/) guide.
 
