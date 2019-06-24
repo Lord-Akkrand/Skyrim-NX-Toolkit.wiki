@@ -1,9 +1,9 @@
-- **Q: How do I get CFW on my Switch?**
+**Q: How do I get CFW on my Switch?**
 
 **A:** Follow [this](https://switch.homebrew.guide/) guide.
 
 
-- **Q: Does this work with a physical copy?**
+1. **Q: Does this work with a physical copy?**
 
 **A:** Yes, this works with both physical and digital.
 
