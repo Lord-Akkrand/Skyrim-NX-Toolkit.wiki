@@ -25,7 +25,7 @@
 
 ## **Q: What is the difference between the the py versions of the scripts and the non py_ versions.**
 
-**A:** _The py_ versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The py_ version also lets you make edits to certain aspects of the scripts._
+**A:** _The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
 
 
 ## **Q: What edits can be done with the py_ version?**
