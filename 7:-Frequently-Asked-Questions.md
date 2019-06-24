@@ -35,6 +35,8 @@
 **A:** Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. Be careful with setting high thread counts, it can cause issues!
 
 **Q:** When the toolkit starts to converting audio it gives me errors, how do I fix this?
+
+**Example:**
 `Exception in thread Thread-30995:
 Traceback (most recent call last):
   File "threading.py", line 917, in _bootstrap_inner
