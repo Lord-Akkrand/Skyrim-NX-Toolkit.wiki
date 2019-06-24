@@ -81,7 +81,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 - _You are probably converting a file that is already converted. Do not reconvert converted files._
 
 
-# **Why am I getting this error from multiple files?** 
+# **Why am I getting "Could not apply rule for" error?** 
 
 **_Example:_**
 
