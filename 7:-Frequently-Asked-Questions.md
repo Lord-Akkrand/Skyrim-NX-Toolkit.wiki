@@ -81,6 +81,11 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 - _You are probably converting a file that is already converted. Do not reconvert converted files._
 
 
+# **Why am I getting this error from multiple files? `Could not apply rule for <data\textures\wulfharth\weapons\dragonbone\dragonbonesword_n.dds>`
+
+- _The mod you are converting has spaces or symbols on the folder name! Remove all spaces and symbols for the folder YOU created. **Do not change any contents inside of that folder.**_ 
+
+
 # **How do I fix MSVCR100.dll error?**
 
 - _Download [this.](https://www.microsoft.com/en-gb/download/details.aspx?id=8328)_
