@@ -3,7 +3,7 @@
 **A:** Follow [this](https://switch.homebrew.guide/) guide.
 
 
-**Q: Does this work with a physical copy?**
+# **Q: Does this work with a physical copy?**
 
 **A:** Yes, this works with both physical and digital.
 
