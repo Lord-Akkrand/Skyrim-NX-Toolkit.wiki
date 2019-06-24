@@ -1,15 +1,11 @@
-**Q: How do I get CFW on my Switch?**
+-**Q: How do I get CFW on my Switch?**
 
 **A:** Follow [this](https://switch.homebrew.guide/) guide.
 
 
-
-
-**Q: Does this work with a physical copy?**
+-**Q: Does this work with a physical copy?**
 
 **A:** Yes, this works with both physical and digital.
-
-
 
 
 **Q: Do SKSE mods work?**
