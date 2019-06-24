@@ -45,7 +45,7 @@
 
 # **When the toolkit starts converting audio it gives me errors, how do I fix this?**
 
-**Example:**
+**_Example:_**
 
 `Exception in thread Thread-30995:
 Traceback (most recent call last):
