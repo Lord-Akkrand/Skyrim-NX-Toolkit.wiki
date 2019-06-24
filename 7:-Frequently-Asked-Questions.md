@@ -1,50 +1,49 @@
+# **How do I get CFW on my Switch?**
 
-**Q: How do I get CFW on my Switch?** 
-
-**A:** _Follow [this](https://switch.homebrew.guide/) guide._ 
-
-
-**Q: Does this work with a physical copy?**
-
-**A:** _Yes, this works with both physical and digital._
+_Follow [this](https://switch.homebrew.guide/) guide._
 
 
-**Q: Do SKSE mods work?**
+# **Does this work with a physical copy?**
 
-**A:** _No and they never will._
-
-
-**Q: Does MCM work?**
-
-**A:** _No, that requires SKSE._
+_Yes, this works with both physical and digital._
 
 
-**Q: Does someone have X mod ported they can share?**
+# **Do SKSE mods work?**
 
-**A:** _No mods are to be shared unless the original author has given permission to upload on [Nexus!](https://www.nexusmods.com/skyrimnintendoswitch)_
-
-
-**Q: What is the difference between the the py versions of the scripts and the non py_ versions.**
-
-**A:** _The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
+_No and they never will._
 
 
-**Q: What edits can be done with the py_ version?**
+# **Does MCM work?**
 
-**A:** _For example, you can edit sizes.py to add rules for texture resizing. If you want a certain path to be 2K, you can set a rule._
-
-
-**Q: How do I use the py_ version?**
-
-**A:** _Simply look at the scripts, instead of using convert_mod for example you can use py_convert_mod._
+_No, that requires SKSE._
 
 
-**Q: How can I speed up the conversion process?**
+# **Does someone have X mod ported they can share?**
 
-**A:** _Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. Be careful with setting high thread counts, it can cause issues!_
+_No mods are to be shared unless the original author has given permission to upload on [Nexus!](https://www.nexusmods.com/skyrimnintendoswitch)_
 
 
-**Q: When the toolkit starts to converting audio it gives me errors, how do I fix this?**
+# **What is the difference between the the py versions of the scripts and the non py_ versions.**
+
+_The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
+
+
+# **What edits can be done with the py_ version?**
+
+_For example, you can edit sizes.py to add rules for texture resizing. If you want a certain path to be 2K, you can set a rule._
+
+
+# **How do I use the py_ version?**
+
+_Simply look at the scripts, instead of using convert_mod for example you can use py_convert_mod._
+
+
+# **How can I speed up the conversion process?**
+
+_Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. Be careful with setting high thread counts, it can cause issues!_
+
+
+# **When the toolkit starts to converting audio it gives me errors, how do I fix this?**
 
 **Example:**
 
@@ -64,44 +63,44 @@ Traceback (most recent call last):
     with open(filename_wav, "rb") as wav_file:
 FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloads\\skyrim\\toolkitrelease\\mergedmods_convertedandpacked\\sound\\voice\\mergedmods.esp\\cyrmaleargonian\\cyrwicomme_cyrwicommentpla_00072519_1.wav'`
 
-**A:** _Lower your thread count inside of settings.ini._
+_Lower your thread count inside of settings.ini._
 
 
-**Q: How do I change the default texture size? (1K, 2K).**
+# **How do I change the default texture size? (1K, 2K).**
 
-**A:** _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K and `4194304` for 2K. **Anything above 1K can cause freezing issues!**_
-
-
-**Q: When converting mods, can I mix and match converted mods and non converted?**
-
-**A:** _Do not do this! If your mod is already converted you can create issues by reconverting them._
+_The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K and `4194304` for 2K. **Anything above 1K can cause freezing issues!**_
 
 
-**Q: The toolkit said a file could not be found, why?**
+# **When converting mods, can I mix and match converted mods and non converted?**
 
-**A:** _You are probably converting a file that is already converted. Do not reconvert converted files._
-
-
-**Q: How do I fix MSVCR100.dll error?**
-
-**A:** _Download [this.](https://www.microsoft.com/en-gb/download/details.aspx?id=8328)_
+_Do not do this! If your mod is already converted you can create issues by reconverting them._
 
 
-**Q: I can't find the Creation Kit to extract `HavocBehaviourPostProcess.exe` for my animations! Can you just add it to the toolkit?**
+# **The toolkit said a file could not be found, why?**
 
-**A:** _No due to copyright reasons, the Creation Kit can be found inside of [Bethesda Launcher.](https://bethesda.net/game/bethesda-launcher)_
-
-
-**Q: Do I need Skyrim SE to merge plugins? (.esp, .esm).**
+_You are probably converting a file that is already converted. Do not reconvert converted files._
 
 
-**A:** _In order to use zMerge you need to own Skyrim SE on PC._
+# **How do I fix MSVCR100.dll error?**
 
-**Q: Why is the toolkit marking .esp directory's to be deleted?!**
+_Download [this.](https://www.microsoft.com/en-gb/download/details.aspx?id=8328)_
 
 
-**A:** _This is part of the cleanup process to reduce unnecessary space. **It is crucial to include the .esp and .esm files with your mods before converting! If you don't it will delete files you need.**_
+# **I can't find the Creation Kit to extract `HavocBehaviourPostProcess.exe` for my animations! Can you just add it to the toolkit?**
 
-**Q: I have a 64 bit animation that failed to convert, how do I fix this?**
+_No due to copyright reasons, the Creation Kit can be found inside of [Bethesda Launcher.](https://bethesda.net/game/bethesda-launcher)_
 
-**A:** Source out the same mod from Oldrim (Skyrim Legendary Edition), replace the 64 bit animation with the Oldrim animation.
+
+# **Do I need Skyrim SE to merge plugins? (.esp, .esm).**
+
+
+_In order to use zMerge you need to own Skyrim SE on PC._
+
+# **Why is the toolkit marking .esp directory's to be deleted?!**
+
+
+_This is part of the cleanup process to reduce unnecessary space. **It is crucial to include the .esp and .esm files with your mods before converting! If you don't it will delete files you need.**_
+
+# **I have a 64 bit animation that failed to convert, how do I fix this?**
+
+Source out the same mod from Oldrim (Skyrim Legendary Edition), replace the 64 bit animation with the Oldrim animation.
