@@ -91,16 +91,17 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 - _No due to copyright reasons, the Creation Kit can be found inside of [Bethesda Launcher.](https://bethesda.net/game/bethesda-launcher)_
 
 
-# **Do I need Skyrim SE to merge plugins? (.esp, .esm).**
-
-
-- _In order to use zMerge you need to own Skyrim SE on PC._
-
-# **Why is the toolkit marking .esp directory's to be deleted?!**
-
-
-- _This is part of the cleanup process to reduce unnecessary space. **It is crucial to include the .esp and .esm files with your mods before converting! If you don't it will delete files you need.**_
-
 # **I have a 64 bit animation that failed to convert, how do I fix this?**
 
 - _Source out the same mod from Oldrim (Skyrim Legendary Edition), replace the 64 bit animation with the Oldrim animation._
+
+
+# **Do I need Skyrim SE to merge plugins? (.esp, .esm).**
+
+- _In order to use zMerge you need to own Skyrim SE on PC._
+
+
+# **Why is the toolkit marking .esp directory's to be deleted?!**
+
+- _This is part of the cleanup process to reduce unnecessary space. **It is crucial to include the .esp and .esm files with your mods before converting! If you don't it will delete files you need.**_
+
