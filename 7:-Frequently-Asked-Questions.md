@@ -23,7 +23,7 @@
 - _No mods are to be shared unless the original author has given permission to upload on [Nexus!](https://www.nexusmods.com/skyrimnintendoswitch)_
 
 
-# **What is the difference between the the py versions of the scripts and the non py_ versions.**
+# **What is the difference between the the py_ versions of the scripts and the non py_ versions.**
 
 - _The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
 
