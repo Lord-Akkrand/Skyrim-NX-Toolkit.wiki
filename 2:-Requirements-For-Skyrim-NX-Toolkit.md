@@ -10,5 +10,5 @@ These tools are:
 - `textconv.exe` <https://github.com/Microsoft/DirectXTex/releases>
 - `texdiag.exe` <https://github.com/Microsoft/DirectXTex/releases>
 - `HavocBehaviourPostProcess.exe` is available from the Bethesda Creation Kit.  
-**It is necessary to convert any mod that has animations in it, and you are also required to have a 32-bit version of those animation files in order to perform that conversion. If you have the CK, you need to copy `Tools\HavokBehaviorPostProcessHavocBehaviourPostProcess.exe` to the `Utilities` directory in the Skyrim-NX-Toolkit.**
+**It is necessary to convert any mod that has animations in it, and you are also required to have a 32-bit version of those animation files in order to perform that conversion. If you have the CK, you need to copy `Tools\HavokBehaviorPostProcess\HavocBehaviourPostProcess.exe` to the `Utilities` directory in the Skyrim-NX-Toolkit.**
 
