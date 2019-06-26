@@ -48,17 +48,17 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
-- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, locate this folder and keep an eye on it because we will need this soon.
-
-![](https://i.imgur.com/qKVhAV7.png)
-
-- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process. It will generate a new folder with the same name as your merged .esp, this folder is located in the same directory as "Relinker Output".
+- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process. It will generate a new folder with the same name as your merged .esp, locate this folder and keep an eye on it because we will need this soon.
 
 ![](https://i.imgur.com/HC5RL4O.png)
 
-- Once your merge is complete, completely close out of Mod Organizer 2 so your new merge is saved. **If you get ANY errors with your .esp merge then use the CLOBBER option instead of the CLEAN option.** 
+- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, this is located in the same folder as your merge above.
 
-- As I mentioned above, we now need to take the contents from inside "Relinker Output" and drag it into your merged plugin folder. My .esp merge was named TutorialMerge.esp so my merge folder is called TutorialMerge. Take the content inside "Relinker Output" and move them inside of "TutorialMerge".
+![](https://i.imgur.com/qKVhAV7.png)
+
+- Once your merge and script relink is complete, close out of Mod Organizer 2 so your new merge is saved. **If you get ANY errors with your .esp merge then use the CLOBBER option instead of the CLEAN option.** 
+
+- As I mentioned above, we now need to take the contents from inside "Relinker Output" and drag it into your merged plugin folder. My .esp merge was named TutorialMerge.esp so my merge folder is called TutorialMerge. Take the content *inside* "Relinker Output" and move them *inside* of "TutorialMerge".
 
 - Breathe, your merge is now complete! Lets add the TutorialMerge folder into your Mod Organizer 2 load order. Inside of Mod Organizer 2 click the folder drop down and "Open Mods Folder", drag your Merged folder into this directory.
 
