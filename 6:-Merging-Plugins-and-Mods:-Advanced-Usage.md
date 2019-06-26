@@ -52,7 +52,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/HC5RL4O.png)
 
-- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, this is located in the same folder as your merge above.
+- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, this is located in the same directory as your merge above.
 
 ![](https://i.imgur.com/qKVhAV7.png)
 
