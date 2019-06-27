@@ -23,6 +23,10 @@
 - _No mods are to be shared unless the original author has given permission to upload on [Nexus!](https://www.nexusmods.com/skyrimnintendoswitch)_
 
 
+# **What is the difference between the Clobber option and the Clean version in zMerge?**
+
+- _(From Mator) Clobber works by copying records as overrides, "Clobbering" the plugins that were merged off of the merge's masters, and then allowing xEdit to "clamp" the formIDs and references to the new FormID ordinal, just happens to cause everything to line up. Clean works by copying records as new records and then fixing every reference in the merge to point to the new versions of the records in the merge instead of the plugins that were merged, then using xEdit's CleanMasters function to remove the masters._
+
 # **What is the difference between the the py_ versions of the scripts and the non py_ versions.**
 
 - _The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
