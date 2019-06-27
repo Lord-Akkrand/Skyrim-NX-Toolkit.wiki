@@ -27,6 +27,15 @@
 
 - _(From Mator) Clobber works by copying records as overrides, "Clobbering" the plugins that were merged off of the merge's masters, and then allowing xEdit to "clamp" the formIDs and references to the new FormID ordinal, just happens to cause everything to line up. Clean works by copying records as new records and then fixing every reference in the merge to point to the new versions of the records in the merge instead of the plugins that were merged, then using xEdit's CleanMasters function to remove the masters._
 
+
+# **Relink Scripts says it can't find map.json at the top of the log, how do I fix it?**
+
+**_Example:_**
+
+`[WARN] Form ID map for MERGEDESP not found at D:\mod organizer\MERGEDESP\merge\map.json`
+
+- _There is a bug that can potentially break the path of your merge output, if this happens it will mess up script relinker because it cant find map.json. Set your merge output to point to your zMerge directory by going to zMerge>Settings>Merge Settings._
+
 # **What is the difference between the the py_ versions of the scripts and the non py_ versions.**
 
 - _The `py_` versions can be more up to date, however it requires [Python 3.X](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. The `py_` version also lets you make edits to certain aspects of the scripts._
