@@ -32,7 +32,7 @@
 
 **_Example:_**
 
-`[WARN] Form ID map for MERGEDESP not found at D:\mod organizer\MERGEDESP\merge\map.json`
+`[WARN] Form ID map for KhajiitHasWarez not found at D:\Programs\Skyrim-NX-Toolkit-master\zMerge\KhajiitHasWarez\merge\map.json`
 
 - _There is a bug that can potentially break the path of your merge output, if this happens it will mess up script relinker because it cant find map.json. Set your merge output to point to your zMerge directory by going to zMerge>Settings>Merge Settings._
 
