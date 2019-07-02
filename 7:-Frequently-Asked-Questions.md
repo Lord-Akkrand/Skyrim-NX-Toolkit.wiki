@@ -17,6 +17,10 @@
 
 - _No, that requires SKSE._
 
+# **How do I fix the infinite load screen issue?**
+
+- _Some .esm/.esp do not like being merged, such as USSEP. Also make sure to disable auto save when fast traveling in your game settings._
+
 
 # **Does someone have X mod ported they can share?**
 
