@@ -102,7 +102,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 **_Example:_**
 
-`Could not apply rule for <data\textures\wulfharth\weapons\dragonbone\dragonbonesword_n.dds>`
+`Could not apply rule for <MOD NAME\textures\wulfharth\weapons\dragonbone\dragonbonesword_n.dds>`
 
 - _The mod you are converting has spaces or symbols on the folder name! Remove all spaces and symbols for the folder YOU created. **Do not change any contents inside of that folder.**_ 
 
