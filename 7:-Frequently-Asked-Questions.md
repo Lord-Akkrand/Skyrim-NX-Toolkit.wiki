@@ -102,11 +102,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **Why am I getting "Could not apply rule for" error?** 
 
-**_Example:_**
-
-`Could not apply rule for <MOD NAME\textures\wulfharth\weapons\dragonbone\dragonbonesword_n.dds>`
-
-- _The mod you are converting has spaces or symbols on the folder name! Remove all spaces and symbols for the folder YOU created. **Do not change any contents inside of that folder.**_ 
+- _Please notify us if you get this error so we can add a rule to the toolkit._
 
 
 # **How do I fix MSVCR100.dll error?**
