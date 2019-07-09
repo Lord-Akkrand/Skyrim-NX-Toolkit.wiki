@@ -32,6 +32,13 @@
 
 - _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K, `4194304` for 2K and `262144` for 512. **Anything above 512 can cause freezing issues!**_
 
+# **The toolkit said a texture failed to convert, how do I fix this?**
+
+**_Example:_**
+
+`Error During Conversion of d:\programs\skyrimmodding\skyrim-nx-toolkit-master\mrrobot_convertedandpacked\textures\billyro\soulgemstand\soulgemstand_m.dds`
+
+-_Please locate the file in error and let us know in the #help section._
 
 # **What is the difference between the Clobber option and the Clean version in zMerge?**
 
@@ -118,7 +125,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **Why am I getting "Could not apply rule for" error?** 
 
-- _Please notify us if you get this error so we can add a rule to the toolkit._
+- _Please notify us in the #help section so we can add a rule to the toolkit._
 
 
 # **How do I fix MSVCR100.dll error?**
