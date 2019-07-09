@@ -83,7 +83,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 - _Lower your thread count inside of settings.ini._
 
 
-# **How do I change the default texture size? (1K, 2K).**
+# **How do I change the default texture size? (2K, 1K, 512).**
 
 - _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K, `4194304` for 2K and `262144` for 512. **Anything above 512 can cause freezing issues!**_
 
