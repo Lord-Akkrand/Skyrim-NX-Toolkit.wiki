@@ -65,7 +65,7 @@
 
 - _Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. Be careful with setting high thread counts, it can cause issues!_
 
-- _You can also turn on multiprcoessing by setting `multiprocessing = False` to `multiprocessing = True`. If you don't have a powerful processor or use VM I'd keep this option off._
+- _You can also turn on multiprcoessing by setting `multiprocessing = False` to `multiprocessing = True`. If you don't have a powerful processor or if you use VM I'd keep this option off._
 
 # **When the toolkit starts converting audio it gives me errors, how do I fix this?**
 
