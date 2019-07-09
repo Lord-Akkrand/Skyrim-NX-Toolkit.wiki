@@ -104,11 +104,6 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **The toolkit said a file could not be found, why?**
 
-- _You are probably converting a file that is already converted. Do not reconvert converted files._
-
-
-# **The toolkit said a file could not be found, why?**
-
 **_Example:_**
 
 `Found 0 dds files to convert`
