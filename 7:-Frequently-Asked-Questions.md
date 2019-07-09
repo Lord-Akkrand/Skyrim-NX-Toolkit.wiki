@@ -85,7 +85,7 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **How do I change the default texture size? (1K, 2K).**
 
-- _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K and `4194304` for 2K. **Anything above 1K can cause freezing issues!**_
+- _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K, `4194304` for 2K and `262144` for 512. **Anything above 512 can cause freezing issues!**_
 
 
 # **When converting mods, can I mix and match converted mods and non converted?**
