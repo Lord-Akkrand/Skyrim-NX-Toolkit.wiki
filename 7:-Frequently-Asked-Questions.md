@@ -104,15 +104,15 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 **_Example:_**
 
-`Found 0 dds files to convert
+`Found 0 dds files to convert`
 
-Found 0 32-bit hkx files to convert
+`Found 0 32-bit hkx files to convert`
 
-Found 0 64-bit hkx files to convert
+`Found 0 64-bit hkx files to convert`
 
-Found 0 txt files to convert
+`Found 0 txt files to convert`
 
-Found 0 sound files to convert`
+`Found 0 sound files to convert`
 
 - _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>(MOD FILES INSIDE)_
 
