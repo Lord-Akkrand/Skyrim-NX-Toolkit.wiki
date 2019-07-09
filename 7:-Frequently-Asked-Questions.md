@@ -102,7 +102,8 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **The toolkit said a file could not be found, why?**
 
-**_EXAMPLE_**
+**_Example:_**
+
 `Found 0 dds files to convert
 Found 0 32-bit hkx files to convert
 Found 0 64-bit hkx files to convert
