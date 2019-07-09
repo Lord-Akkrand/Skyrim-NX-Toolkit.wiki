@@ -92,13 +92,24 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloa
 
 # **When converting mods, can I mix and match converted mods and non converted?**
 
-- _Do not do this! If your mod is already converted you can create issues by reconverting them._
+- _Yes, the toolkit will skip files that are already converted._
 
 
 # **The toolkit said a file could not be found, why?**
 
 - _You are probably converting a file that is already converted. Do not reconvert converted files._
 
+
+# **The toolkit said a file could not be found, why?**
+
+**_EXAMPLE_**
+`Found 0 dds files to convert
+Found 0 32-bit hkx files to convert
+Found 0 64-bit hkx files to convert
+Found 0 txt files to convert
+Found 0 sound files to convert`
+
+- _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>(MOD FILES INSIDE)_
 
 # **Why am I getting "Could not apply rule for" error?** 
 
