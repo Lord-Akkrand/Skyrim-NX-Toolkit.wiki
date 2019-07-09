@@ -38,7 +38,7 @@
 
 `Error During Conversion of d:\programs\skyrimmodding\skyrim-nx-toolkit-master\mrrobot_convertedandpacked\textures\billyro\soulgemstand\soulgemstand_m.dds`
 
--_Please locate the file in error and let us know in the #help section._
+- _Please locate the file in error and let us know in the #help section._
 
 # **What is the difference between the Clobber option and the Clean version in zMerge?**
 
