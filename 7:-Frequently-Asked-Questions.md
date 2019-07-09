@@ -25,7 +25,7 @@
 
 # **How do I fix the infinite load screen issue?**
 
-- _Make sure to disable auto save when fast traveling in your game settings. It is also recommended to set your texture resize to 512 to prevent infinite load screens due to ram._
+- _Make sure to disable auto save when fast traveling in your game settings. It is also recommended to set your texture resize to 512 to prevent infinite load screens due to ram limitations._
 
 
 # **How do I change the default texture size? (2K, 1K, 512).**
