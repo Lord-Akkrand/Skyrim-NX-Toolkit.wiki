@@ -74,28 +74,6 @@
 
 - _You can also turn on multiprcoessing by setting `multiprocessing = False` to `multiprocessing = True`. If you don't have a powerful processor or if you use VM I'd keep this option off._
 
-# **When the toolkit starts converting audio it gives me errors, how do I fix this?**
-
-**_Example:_**
-
-`Exception in thread Thread-30995:
-Traceback (most recent call last):
-  File "threading.py", line 917, in _bootstrap_inner
-  File "threading.py", line 865, in run
-  File "job_manager.py", line 64, in JobWorker
-    job.Run()
-  File "job_manager.py", line 28, in Run
-    retVal = self.m_Func(*self.m_Args)
-  File "convert_sound_zappa.py", line 160, in ConvertSound
-    return ConvertSound_Internal(filepath_without_extension)
-  File "convert_sound_zappa.py", line 130, in ConvertSound_Internal
-    channels = WAV2DSP(filename_wav, filename_dsp0, filename_dsp1)
-  File "convert_sound_zappa.py", line 23, in WAV2DSP
-    with open(filename_wav, "rb") as wav_file:
-FileNotFoundError: [Errno 2] No such file or directory: 'c:\\users\\xxx\\downloads\\skyrim\\toolkitrelease\\mergedmods_convertedandpacked\\sound\\voice\\mergedmods.esp\\cyrmaleargonian\\cyrwicomme_cyrwicommentpla_00072519_1.wav'`
-
-- _Lower your thread count inside of settings.ini._
-
 
 # **When converting mods, can I mix and match converted mods and non converted?**
 
