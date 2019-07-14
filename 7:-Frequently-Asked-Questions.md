@@ -25,7 +25,7 @@
 
 # **How do I fix the infinite load screen issue?**
 
-- _Make sure to disable auto save when fast traveling in your game settings. It is also recommended to set your texture resize to 512 to prevent infinite load screens due to ram limitations._
+- _Make sure to disable auto save when fast traveling in your game settings. It is also recommended to keep your textures at 512 to prevent infinite load screens due to ram limitations._
 
 
 # **How do I change the default texture size? (2K, 1K, 512).**
@@ -70,7 +70,7 @@
 
 # **How can I speed up the conversion process?**
 
-- _Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. Be careful with setting high thread counts, it can cause issues!_
+- _Inside the root of your toolkit you will find `setting.ini`, you can open this and change the thread count to speed up the process up. 1 thread=how many files are being converted at once. Be careful with setting high thread counts, it can cause issues!_
 
 - _You can also turn on multiprcoessing by setting `multiprocessing = False` to `multiprocessing = True`. If you don't have a powerful processor or if you use VM I'd keep this option off._
 
@@ -94,11 +94,11 @@
 
 `Found 0 sound files to convert`
 
-- _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>(MOD FILES INSIDE)_
+- _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>(MOD FILES INSIDE)._
 
 # **Why am I getting "Could not apply rule for" error?** 
 
-- _Please notify us in the #help section so we can add a rule to the toolkit._
+- _The most common reason is because you created a mod folder and kept the "Data" folder. Take the contents out of the Data folder and delete the Data folder. Please notify us in the #help section if any other rules don't apply._
 
 
 # **How do I fix MSVCR100.dll error?**
@@ -113,7 +113,7 @@
 
 # **I have a 64 bit animation that failed to convert, how do I fix this?**
 
-- _Source out the same mod from Oldrim (Skyrim Legendary Edition), replace the 64 bit animation with the Oldrim animation._
+- _The toolkit can't handle 64 bit behavior animations or skeletons. Source out the same mod from Oldrim (Skyrim Legendary Edition), replace the 64 bit animation with the Oldrim animation._
 
 
 # **Do I need Skyrim SE to merge plugins? (.esp, .esm).**
