@@ -25,12 +25,12 @@
 
 # **How do I fix the infinite load screen issue?**
 
-- _Make sure to disable auto save when fast traveling in your game settings. It is also recommended to keep your textures at 512 to prevent infinite load screens due to ram limitations._
+- _Make sure to disable auto save when fast traveling in your game settings._
 
 
 # **How do I change the default texture size? (2K, 1K, 512).**
 
-- _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K, `4194304` for 2K and `262144` for 512. **Anything above 512 can cause freezing issues!**_
+- _The toolkit will resize your textures based on what you specify. Open settings.ini and change `defaultsizelimit` to `1048576` for 1K (default), `4194304` for 2K and `262144` for 512._
 
 # **The toolkit said a texture failed to convert, how do I fix this?**
 
