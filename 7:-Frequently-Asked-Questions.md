@@ -26,6 +26,7 @@
 # **How do I fix the infinite load screen issue?**
 
 - _Make sure to disable auto save when fast traveling in your game settings._
+- _Locate your Skyrim.ini and change fPostLoadUpdateTimeMS=500.0 to fPostLoadUpdateTimeMS=2000.0._
 
 
 # **How do I change the default texture size? (2K, 1K, 512).**
