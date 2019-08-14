@@ -1,1 +1,1 @@
-[YouTube Tutorial](https://www.youtube.com/watch?v=YG-yTRiOGyM) - Converting FNIS/Flower Girls/Amorous Adventures.
+[YouTube Tutorial](https://www.youtube.com/watch?v=YG-yTRiOGyM) - Converting Flower Girls and Amorous Adventures.
