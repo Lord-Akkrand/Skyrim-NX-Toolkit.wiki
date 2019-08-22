@@ -27,7 +27,8 @@
 
 - _Make sure to disable auto save when fast traveling in your game settings._
 - _Locate your Skyrim.ini and change fPostLoadUpdateTimeMS=500.0 to fPostLoadUpdateTimeMS=2000.0._
-- _You might have to many plugins merged together (.esm, .esp, .esl). I recommend not to merge mods that have a lot of content such as, Bruma, Legacy of the Dragonborn, etc.
+- _Overlocking your Switch can help with this issue. [SysClk](https://github.com/retronx-team/sys-clk/releases) and [SysClkEditor](https://github.com/SunTheCourier/sys-clk-Editor/releases)_
+- _You might have to many plugins merged together (.esm, .esp, .esl). I recommend not to merge mods that have a lot of content such as, Bruma, Legacy of the Dragonborn, etc._
 
 # **How do I change the default texture size? (2K, 1K, 512).**
 
