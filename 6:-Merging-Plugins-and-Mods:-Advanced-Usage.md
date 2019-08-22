@@ -44,11 +44,11 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/usCKT7r.png)
 
-- Go to the "plugins" tab and select the .esm/.esp files you want to merge (I personally merge everything). The default Skyrim .esm files do not need to be selected.
+- Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. **I suggest not to merge mods that add new content such as Bruma, Legacy of the Dragonborn, etc. Keep in mind, not all plugins like to be merged such as FNIS, Celtic Music, etc.**
 
 ![](https://i.imgur.com/hvi49ff.png)
 
-- Go to your "data" tab and click on "General Assets", **ensure "Copy General Assets" is unchecked** proceed with all your options by selecting "OK" at the bottom.
+- Go to your "data" tab and click on "General Assets", **ensure "Copy General Assets" is unchecked** keep all the other options enabled and hit "OK" at the bottom.
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
