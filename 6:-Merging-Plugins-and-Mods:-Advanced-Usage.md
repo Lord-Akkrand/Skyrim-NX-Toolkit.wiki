@@ -40,7 +40,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/ZEvo8BD.png)
 
-- Now go to "merge settings" and ensure that zMerge is point to the same directory as your installed mods. (Same directory as above).
+- Now go to "merge settings" and ensure that zMerge is pointing to the directory as your installed mods. (Same directory as above).
 
 ![](https://i.imgur.com/oMmAd3X.png)
 
@@ -56,32 +56,29 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
-- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process. It will generate a new folder with the same name as your merged .esp, locate this folder and keep an eye on it because we will need this soon.
+- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process.
 
 ![](https://i.imgur.com/HC5RL4O.png)
 
-- Select "Relink Scripts" at the bottom and let it run it process. It will generate a new folder called **Relinker Output**, this is located in the same directory as your merge above.
+- Select "Relink Scripts" at the bottom and let it run it process.
 
 ![](https://i.imgur.com/qKVhAV7.png)
 
 - Once your merge and script relink is complete, close out of Mod Organizer 2 so your new merge is saved.
 
-- We now need to take the contents from inside "Relinker Output" and drag it into your merged plugin folder. For example, my .esp merge was named TutorialMerge.esp so my merge folder is called TutorialMerge. Take the content **inside** "Relinker Output" and move them **inside** of "TutorialMerge".
+- Refresh Mod Organizer 2
 
-- Breathe, your merge is now complete! Lets add the TutorialMerge folder into your Mod Organizer 2 load order. Inside of Mod Organizer 2 click the folder drop down and "Open Mods Folder", drag your Merged folder into this directory.
+![](https://i.imgur.com/0XsxmCn.png)
 
-![](https://i.imgur.com/ZSlNZcB.png)
+- At the bottom of your load order you will now see your merged .esp content as well as your relinked scripts, enable both of these and keep them at the bottom of you load order. **"Relinker Output" should be at the bottom.**
 
-- Restart Mod Organizer 2.
-- At the bottom of your load order you will now see your merged .esp along will all proper fixes. Enable this and keep this at the bottom of your load order so it overrides all necessary files.  
-
-![](https://i.imgur.com/38KzFUU.png)
+![](https://i.imgur.com/M5votoO.png)
 
 - Go to your Mod Organizer 2 drop down and select "Explore Virtual Folder" and run it.
 
 ![](https://i.imgur.com/nThuDaL.png)
 
-- Once this is open you will see a lot of files, the majority of these files are NOT needed. Select your **merged .esp** along with **interface, meshes, music, scripts, seq, sound and texture folders.** 
+- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged .esp and the .ini that matches your .esp name** along with **interface, meshes, music, scripts, seq, video sound and texture folders.** 
 
 ![](https://i.imgur.com/ySgsPlL.png)
 
