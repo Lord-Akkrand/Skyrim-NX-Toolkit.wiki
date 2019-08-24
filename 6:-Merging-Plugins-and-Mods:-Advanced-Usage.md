@@ -40,6 +40,10 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/ZEvo8BD.png)
 
+- Now go to "merge settings" and ensure that zMerge is point to the same directory as your installed mods. (Same directory as above).
+
+![](https://i.imgur.com/oMmAd3X.png)
+
 - Select "create merge", name your .esm/.esp merge and select the **"clobber"** option on "merge method".
 
 ![](https://i.imgur.com/usCKT7r.png)
