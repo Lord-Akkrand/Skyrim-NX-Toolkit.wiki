@@ -36,9 +36,9 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/vggFe3f.png)
 
-- Navigate to your settings>merge setting> and point your merge output path to the root of your zMerge folder or set it to root/merges. **This step is crucial due to a bug!**
+- Navigate to your settings>integration settings> and point zMerge to your Mod Organizer 2 root directory (where ModOrganizer.exe exists) and point zMerge to the location of where your mods are installed within Mod Organizer 2 directory.
 
-![](https://i.imgur.com/5ayP1Iz.png)
+![](https://i.imgur.com/ZEvo8BD.png)
 
 - Select "create merge", name your .esm/.esp merge and select the **"clobber"** option on "merge method".
 
