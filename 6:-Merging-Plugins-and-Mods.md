@@ -47,7 +47,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/ZEvo8BD.png)
 
-- Now go to "merge settings" and ensure that zMerge is pointing to the directory as your installed mods. (Same directory as above).
+- Now go to "merge settings" and ensure that zMerge is pointing to the directory of your installed mods within Mod Organizer 2 (Same directory as above).
 
 ![](https://i.imgur.com/oMmAd3X.png)
 
