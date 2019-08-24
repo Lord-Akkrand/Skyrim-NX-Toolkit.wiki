@@ -71,7 +71,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/qKVhAV7.png)
 
-- Once your merge and script relink is complete, close out of Mod Organizer 2 so your new merge is saved.
+- Once your merge and script relink is complete, close out of zMerge so your new merge is saved.
 
 - Refresh Mod Organizer 2
 
