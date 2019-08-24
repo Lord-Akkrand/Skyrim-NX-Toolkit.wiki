@@ -89,7 +89,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/ySgsPlL.png)
 
-- Go to Edit on the top and select **"copy to folder"**, navigate to your NX-Toolkit folder and create a new folder. Name your mod merge whatever you want (ensure this new folder has no spaces in the name).
+- Go to Edit on the top and select **"copy to folder"**, navigate to your NX-Toolkit folder and create a new folder. Name your mod merge folder whatever you want (ensure this new folder has no spaces in the name).
 
 ![](https://i.imgur.com/6AF55zJ.png)
 
