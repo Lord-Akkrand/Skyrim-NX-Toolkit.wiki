@@ -27,7 +27,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/0XsxmCn.png)
 
-- Now that your .bsa are fully extracted you can start preparing your load order, on the left side of Mod Organizer 2 start to organize your mods and **enable** them in the order that you want them to override one another. For example, I want Skyland to override Noble Skyrim so I put Skyland under Noble Skyrim.
+- Now that your .bsa are fully extracted you can start preparing your load order, on the left side of Mod Organizer 2 start to organize your mods in the order that you want them to override one another. For example, I want Skyland to override Noble Skyrim so I put Skyland under Noble Skyrim.
 
 ![](https://i.imgur.com/4vKVdkb.png)
 
