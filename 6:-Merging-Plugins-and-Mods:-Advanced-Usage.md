@@ -36,7 +36,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/vggFe3f.png)
 
-- Navigate to your settings>merge setting> and point your merge output path to the root of your zMerge folder. **This step is crucial due to a bug!**
+- Navigate to your settings>merge setting> and point your merge output path to the root of your zMerge folder or set it to root/merges. **This step is crucial due to a bug!**
 
 ![](https://i.imgur.com/5ayP1Iz.png)
 
