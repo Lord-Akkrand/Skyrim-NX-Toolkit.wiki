@@ -88,7 +88,7 @@
 
 `Found 0 sound files to convert`
 
-- _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>(MOD FILES INSIDE)._
+- _Remove any spaces or symbols on the mod folder name. Do NOT change anything inside that folder. Your directory should be `MODNAME>(MOD FILES INSIDE)` NOT MOD NAME>Data>(MOD FILES INSIDE)._
 
 # **Why am I getting "Could not apply rule for" error?** 
 
