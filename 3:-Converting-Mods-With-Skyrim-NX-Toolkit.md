@@ -12,9 +12,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 - This will create a new folder inside your toolkit with all the converted files, the new folder will be called `ThisIsmyMod_ConvertedAndPacked`.
 
-You're done converting your PC mod to Switch format.
-
-[Here's a video on the process.](https://youtu.be/HvsfitB6wGM)
+You're done converting your PC mod to Switch format. [Here's a video on the process.](https://youtu.be/HvsfitB6wGM)
 
 **How to convert FNIS based mods:**
 - [YouTube Tutorial](https://www.youtube.com/watch?v=YG-yTRiOGyM) - Converting Flower Girls and Amorous Adventures.
