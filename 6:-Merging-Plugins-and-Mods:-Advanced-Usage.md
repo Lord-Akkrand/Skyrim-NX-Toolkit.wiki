@@ -1,5 +1,8 @@
 We are limited to 10 plugins (.esm/.esp) in total, in order to get around this we need to merge plugins together. Optionally, you can merge all your mods together for a cleaner experience and load order. **This is for advanced users and it requires a lot of steps! Once you get this pattern down it is very easy to do and helps you stay organized.**
 
+**BEFORE WE GET STARTED:**
+- Ensure your PC Skyrim SE directory is clean with no other mods installed into this directory! This includes SKSE! We don't want other mods to ruin your Switch load order and we definitely don't want SKSE scripts added to your Switch load order.
+
 **Prerequisites:**
 - [Skyrim SE on PC.](https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/)
 - [Mod Organizer 2.](https://www.nexusmods.com/skyrimspecialedition/mods/6194?) 
@@ -78,14 +81,12 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/nThuDaL.png)
 
-- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged .esp and the .ini that matches your .esp name** along with **interface, meshes, music, scripts, seq, video sound and texture folders.** 
+- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged .esp and the .ini that matches your .esp name** along with **interface, meshes, music, scripts, seq, sound and texture folders.** In some circumstances you will also copy over the **video** folder for mods like [Falskaar.](https://www.nexusmods.com/skyrimspecialedition/mods/2057/?)
 
 ![](https://i.imgur.com/ySgsPlL.png)
 
-- Go to Edit on the top and select **"copy to folder"**, copy everything into a new folder, name it whatever you want (ensure this new folder has no spaces in the name).
+- Go to Edit on the top and select **"copy to folder"**, navigate to your NX-Toolkit folder and create a new folder. Name your mod merge whatever you want (ensure this new folder has no spaces in the name).
 
 ![](https://i.imgur.com/6AF55zJ.png)
-
-- Locate the folder you created and move it to the inside of NX-Toolkit, it will contain ALL of your mods and .esp merged together!
 
 - You are done! Now use the toolkit to convert everything to Switch format by utilizing convert_mod. If you made it this far then you know what to do but if you're new to this then follow this guide **[here.](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/Skyrim-NX-Toolkit-:-Basic-Usage)**
