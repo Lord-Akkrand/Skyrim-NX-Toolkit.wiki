@@ -18,12 +18,12 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/q4rleT8.png)
 
-- After you've extracted all your .bsa files then **delete all** your .bsa files. 
+- After you've extracted all your .bsa files then **delete all your MOD** .bsa files. 
 **To easily get to your mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder" then use the search function and search for ".bsa", delete all of them.**
 
 ![](https://i.imgur.com/ZSlNZcB.png)
 
-- After you're done extracting all your .bsa files, refresh Mod Organizer 2.
+- After you're done extracting/deleting your mod .bsa files, refresh Mod Organizer 2.
 
 !![](https://i.imgur.com/0XsxmCn.png)
 
