@@ -70,7 +70,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/0XsxmCn.png)
 
-- At the bottom of your load order you will now see your merged .esp content as well as your relinked scripts, enable both of these and keep them at the bottom of you load order. **"Relinker Output" should be at the bottom.**
+- At the bottom of your load order you will now see your merged .esp content as well as your relinked scripts, enable both of these and keep them at the bottom of you load order. **"Relinker Output" should be at the very bottom.**
 
 ![](https://i.imgur.com/M5votoO.png)
 
