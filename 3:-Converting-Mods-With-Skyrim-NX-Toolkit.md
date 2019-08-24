@@ -10,7 +10,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 - Then type convert_mod and enter the name of the folder you want to convert. Example: `convert_mod ThisIsMyMod`.
 
-- This will create a new folder inside your toolkit with all the converted files, the new folder will be called `ThisIsmyMod_ConvertedAndPacked`.
+- This will create a new output folder inside your toolkit with all the converted files, the new folder will be called `ThisIsmyMod_ConvertedAndPacked`.
 
 You're done converting your PC mod to Switch format. [Here's a video on the process.](https://youtu.be/HvsfitB6wGM)
 
