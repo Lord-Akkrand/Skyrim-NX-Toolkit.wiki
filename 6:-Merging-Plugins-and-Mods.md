@@ -63,7 +63,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/HvaHUTX.png)
 
-- Now select "Build Merges" at the bottom to merge all your .esm/.esp into 1 single .esp. Let it run its process.
+- Now select "Build Merges" at the bottom to create your new merged plugins.
 
 ![](https://i.imgur.com/HC5RL4O.png)
 
