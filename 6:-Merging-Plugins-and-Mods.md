@@ -55,7 +55,9 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/usCKT7r.png)
 
-- Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. **I suggest not to merge mods that add new content such as Bruma, Legacy of the Dragonborn, etc. Keep in mind, not all plugins like to be merged such as FNIS, Celtic Music, etc.**
+- Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. Do not merge everything into 1 merge! Create separate merges for different categories. 
+
+- Please take a look at how I break up my merges up, feel free to replicate or come up with your own way. Example: USSEP (not merged), [EnemyOverhauls](https://i.imgur.com/DejD3r5.png), [LandscapesAndTextures](https://i.imgur.com/qxuKnmv.png), [CharactersAndNPCs](https://i.imgur.com/w3pZh2N.png), [GamePlayOverhauls](https://i.imgur.com/pP92cLz.png)
 
 ![](https://i.imgur.com/hvi49ff.png)
 
