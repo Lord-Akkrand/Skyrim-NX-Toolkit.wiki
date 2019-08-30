@@ -21,6 +21,8 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 - After you've extracted all your .bsa files then **delete all your MOD** .bsa files. 
 **To easily get to your mods select the folder drop down inside of Mod Organizer 2 and "Open Mods Folder" then use the search function and search for ".bsa", delete all of them.**
 
+![](https://i.imgur.com/P96hh7P.png)
+
 - After you're done extracting/deleting your mod .bsa files, refresh Mod Organizer 2.
 
 ![](https://i.imgur.com/0XsxmCn.png)
@@ -53,9 +55,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/usCKT7r.png)
 
-- Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. Do not merge everything into 1 merge! Create separate merges for different categories. 
-
-- Please take a look at how I break up my merges up, feel free to replicate or come up with your own way. Example: USSEP (not merged), [EnemyOverhauls](https://i.imgur.com/DejD3r5.png), [LandscapesAndTextures](https://i.imgur.com/qxuKnmv.png), [CharactersAndNPCs](https://i.imgur.com/w3pZh2N.png), [GamePlayOverhauls](https://i.imgur.com/pP92cLz.png)
+- Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. Do not merge everything into 1 merge! Create separate merges for different categories. Examples: USSEP (not merged), [EnemyOverhauls](https://i.imgur.com/DejD3r5.png), [LandscapesAndTextures](https://i.imgur.com/qxuKnmv.png), [CharactersAndNPCs](https://i.imgur.com/w3pZh2N.png), [GamePlayOverhauls](https://i.imgur.com/pP92cLz.png)
 
 ![](https://i.imgur.com/hvi49ff.png)
 
