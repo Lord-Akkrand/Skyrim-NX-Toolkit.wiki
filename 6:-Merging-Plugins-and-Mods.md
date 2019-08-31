@@ -67,7 +67,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/bRMbujo.png)
 
-- Select "Relink Scripts" at the bottom and let it run it process.
+- When your merge is complete, select "Relink Scripts" at the bottom and let it run its process.
 
 ![](https://i.imgur.com/qKVhAV7.png)
 
