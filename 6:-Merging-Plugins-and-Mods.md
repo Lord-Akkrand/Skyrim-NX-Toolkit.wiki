@@ -69,7 +69,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 - When your merge is complete, select "Relink Scripts" at the bottom and let it run its process.
 
-![](https://i.imgur.com/qKVhAV7.png)
+![](https://i.imgur.com/jIPh5Lg.png)
 
 - Once your merge and script relink is complete, close out of zMerge so your new merge is saved.
 
