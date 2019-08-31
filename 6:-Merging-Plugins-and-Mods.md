@@ -79,7 +79,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 - At the bottom of your load order you will now see your merged .esp content as well as your relinked scripts, enable both of these and keep them at the bottom of you load order. **"Relinker Output" should be at the very bottom.**
 
-![](https://i.imgur.com/M5votoO.png)
+![](https://i.imgur.com/cvYNDEC.png)
 
 - Go to your Mod Organizer 2 drop down and select "Explore Virtual Folder" and run it.
 
