@@ -57,7 +57,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 - Go to the "plugins" tab and select the .esm/.esp/.esl files you want to merge. Do not merge everything into 1 merge! Create separate merges for different categories. 
 
-- Examples: USSEP (not merged due to a lot of merges relying on USSEP as a master plugin), [EnemyOverhauls](https://i.imgur.com/DejD3r5.png), [LandscapesAndTextures](https://i.imgur.com/qxuKnmv.png), [CharactersAndNPCs](https://i.imgur.com/w3pZh2N.png), [GamePlayOverhauls](https://i.imgur.com/pP92cLz.png).
+- Examples of merges: USSEP (not merged due to a lot of merges relying on USSEP as a master plugin), [EnemyOverhauls](https://i.imgur.com/DejD3r5.png), [LandscapesAndTextures](https://i.imgur.com/qxuKnmv.png), [CharactersAndNPCs](https://i.imgur.com/w3pZh2N.png), [GamePlayOverhauls](https://i.imgur.com/pP92cLz.png).
 
 ![](https://i.imgur.com/o3H2BN7.png)
 
