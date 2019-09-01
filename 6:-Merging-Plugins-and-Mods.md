@@ -85,7 +85,9 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/nThuDaL.png)
 
-- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged plugins and the .inis that matches your plugin name** along with **interface, meshes, music, scripts, seq, sound and texture folders.** In some circumstances you will also copy over the **video** folder for mods like [Falskaar.](https://www.nexusmods.com/skyrimspecialedition/mods/2057/?)
+- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged plugins and the .ini files that match your plugin name** along with **interface, meshes, music, scripts, seq, sound, video and texture folders.**
+
+- **If you have a plugin that is NOT merged, make sure to copy that plugin as well.**
 
 ![](https://i.imgur.com/8KJq4Nt.png)
 
