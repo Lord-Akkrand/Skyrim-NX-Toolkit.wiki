@@ -59,9 +59,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/hvi49ff.png)
 
-- Go to your "data" tab and click on "General Assets", **ensure "Copy General Assets" is unchecked** keep all the other options enabled and hit "OK" at the bottom.
 
-![](https://i.imgur.com/HvaHUTX.png)
 
 - Now select "Build Merges" at the bottom to create your new merged plugins.
 
