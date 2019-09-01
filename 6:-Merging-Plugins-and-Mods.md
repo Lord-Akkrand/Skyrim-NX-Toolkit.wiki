@@ -83,11 +83,11 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 - Go to your Mod Organizer 2 drop down and select "Explore Virtual Folder" and run it.
 
+![](https://i.imgur.com/nThuDaL.png)
+
+- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged plugins and the .inis that matches your plugin name** along with **interface, meshes, music, scripts, seq, sound and texture folders.** In some circumstances you will also copy over the **video** folder for mods like [Falskaar.](https://www.nexusmods.com/skyrimspecialedition/mods/2057/?)
+
 ![](https://i.imgur.com/8KJq4Nt.png)
-
-- Once this is open you will see a lot of files, the majority of these files are **NOT** needed. Select your **merged .esp and the .ini that matches your .esp name** along with **interface, meshes, music, scripts, seq, sound and texture folders.** In some circumstances you will also copy over the **video** folder for mods like [Falskaar.](https://www.nexusmods.com/skyrimspecialedition/mods/2057/?)
-
-![](https://i.imgur.com/ySgsPlL.png)
 
 - Go to Edit on the top and select **"copy to folder"**, navigate to your NX-Toolkit folder and create a new folder. Name your mod merge folder whatever you want (ensure this new folder has no spaces in the name).
 
