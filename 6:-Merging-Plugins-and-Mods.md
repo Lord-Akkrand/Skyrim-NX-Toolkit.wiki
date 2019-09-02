@@ -31,11 +31,11 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/4vKVdkb.png)
 
-- Once you've finished your load order you will see all your .esm, .esp and .esl files on the right hand side, select the SORT button to allow LOOT to organize your .esm and .esp files in the best order.
+- Once you've finished your load order you will see all your .esm, .esp and .esl files on the right hand side, select the SORT button to allow LOOT to organize your .esm, .esp and .esl files in the best order.
 
 ![](https://i.imgur.com/p1oec96.png)
 
-- We are now ready to merge our .esp/.esm plugins together. Open zMerge from your drop down menu and run it. 
+- We are now ready to merge our .esm/.esp/.esl plugins together. Open zMerge from your drop down menu and run it. 
 
 ![](https://i.imgur.com/y0BR1lw.png)
 
@@ -51,7 +51,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/oMmAd3X.png)
 
-- Select "create merge", name your .esm/.esp merge and select the **"clobber"** option on "merge method".
+- Select "create merge", name your .esp merge and select the **"clobber"** option on "merge method".
 
 ![](https://i.imgur.com/LGGfTYx.png)
 
