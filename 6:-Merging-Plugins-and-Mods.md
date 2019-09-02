@@ -1,4 +1,4 @@
-We are limited to 10 plugins (.esm/.esp) in total, in order to get around this we need to merge plugins together. Optionally, you can merge all your mods together for a cleaner experience and load order. **This is for advanced users and it requires a lot of steps! Once you get this pattern down it is very easy to do and helps you stay organized.**
+We are limited to 10 plugins (.esm/.esp) in total, in order to get around this we need to merge plugins together. Optionally, you can merge all your mods together for a cleaner experience and load order.
 
 **BEFORE WE GET STARTED:**
 - Ensure your PC Skyrim SE directory is clean with no other mods installed into this directory! This includes SKSE! We don't want other mods to ruin your Switch load order and we definitely don't want SKSE scripts added to your Switch load order.
