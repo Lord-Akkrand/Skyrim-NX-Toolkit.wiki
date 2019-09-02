@@ -61,7 +61,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/o3H2BN7.png)
 
-- Now select "Build Merges" at the bottom to create your new merged plugins.
+- After you're done creating all your merges select "Build Merges" at the bottom.
 
 ![](https://i.imgur.com/bRMbujo.png)
 
