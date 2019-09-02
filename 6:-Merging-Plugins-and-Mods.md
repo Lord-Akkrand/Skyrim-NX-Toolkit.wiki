@@ -31,7 +31,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 
 ![](https://i.imgur.com/4vKVdkb.png)
 
-- Once you've finished your load order you will see all your .esm and .esp files on the right hand side, select the SORT button to allow LOOT to organize your .esm and .esp files in the best order.
+- Once you've finished your load order you will see all your .esm, .esp and .esl files on the right hand side, select the SORT button to allow LOOT to organize your .esm and .esp files in the best order.
 
 ![](https://i.imgur.com/p1oec96.png)
 
