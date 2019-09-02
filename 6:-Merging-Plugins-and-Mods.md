@@ -9,8 +9,7 @@ We are limited to 10 plugins (.esm/.esp) in total, in order to get around this w
 - [zEdit by Mator.](https://github.com/z-edit/zedit/releases)
 
 **Grab some coffee, tea or beer, lets get started:**
-- Open Mod Organizer 2 and add zEdit to the drop down list.
-- Add zEdit to Mod Organizer 2.
+- Open Mod Organizer 2 and add zEdit to the drop down list by going to the drop down list and selecting edit.
 
 ![](https://i.imgur.com/zIQeNQf.png)
 
