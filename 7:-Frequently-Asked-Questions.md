@@ -26,7 +26,7 @@
 # **How do I fix the infinite load screen issue?**
 
 - _Make sure to disable auto save when fast traveling in your game settings._
-- _You might have to many plugins merged together (.esm, .esp, .esl). I recommend you split your merges up into categories._
+- _You might have to many plugins merged together (.esm, .esp, .esl). I recommend you split your merges up into categories and refrain from merging big mods like Legacy of the Dragonborn_
 - _Overclocking your Switch can help with this issue. Download [SysClk](https://github.com/retronx-team/sys-clk/releases) and [SysClkEditor](https://github.com/SunTheCourier/sys-clk-Editor/releases)_
 
 
