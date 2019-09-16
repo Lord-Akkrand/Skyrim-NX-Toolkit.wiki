@@ -106,7 +106,7 @@ Now simply search for .esl and rename the file to .esp.
 
 ![](https://i.imgur.com/2qJuC74.png)
 
-- Copy them over to your toolkit and start the conversion process, when complete move **ALL** your converted files and **EVERY** plugin to your Switch.
+- Copy them over to your toolkit and start the conversion process, when complete move **ALL** your converted files and **EVERY** plugin to your Switch. Follow [this](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/4:-Installing-Mods-and-Tweaking-Your-.INI) guide on how to install mods.
 
 # **ENJOY! -NX-TOOLKIT TEAM**
 
