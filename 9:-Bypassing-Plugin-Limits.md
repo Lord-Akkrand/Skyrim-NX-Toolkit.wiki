@@ -33,7 +33,8 @@ Now simply search for .esl and rename the file to .esp.
 - Go back to MO2 and refresh.
 
 ![](https://i.imgur.com/0XsxmCn.png)
-- On the right hand side make sure to re-enable your .esp.
+
+- **After refreshing make sure to enable your .esp on the right panel!**
 
 # **Step 3:** 
 
