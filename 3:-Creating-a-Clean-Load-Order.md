@@ -1,6 +1,6 @@
 We are limited to space on our SD cards, this method here will do 2 things for you. 
 - Help you reduce the amount of data taken up on your SD card.
-- Ensure that you have no duplicates of assets and you will know what mods overwrite each other. You have full control.
+- Ensure that you have no duplicates of assets and you know what mods overwrite each other. You have full control.
 
 # **Requirements:**
 - [Mod Organizer 2.](https://www.nexusmods.com/skyrimspecialedition/mods/6194?) 
