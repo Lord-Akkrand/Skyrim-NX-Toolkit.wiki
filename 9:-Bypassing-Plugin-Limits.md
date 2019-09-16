@@ -1,4 +1,4 @@
-The NX-TOOLKIT team is proud to announce that we have overcome the barrier of being limited to 10 plugins!
+The NX-TOOLKIT team is proud to announce that we've overcome the barrier of being limited to 10 plugins!
 
 # **DISCLAIMER:**
 **ENSURE THAT YOUR SKYRIM SE DIRECTORY IS CLEAN, I SUGGEST TO MAKE A SEPARATE INSTALL OF SKYRIM SE JUST FOR YOUR SWITCH MODDING NEEDS. FAILURE TO DO THIS WILL RESULTS IN OTHER MOD FRAGMENTS, SKSE, SCRIPTS, ETC MESSING UP YOUR LOAD ORDER.**
