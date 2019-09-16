@@ -102,7 +102,7 @@ Now simply search for .esl and rename the file to .esp.
 
 ![](https://i.imgur.com/nThuDaL.png)
 
-- Select all of your .esm/.esp, .ini (to add to Skyrim.ini later) and all your mod assets.
+- Select all of your .esm/.esp (**EXCEPT Skyrim.esm, Update.esm, Dawnguard.esm, HearthFires.esm and Dragonborn.esm**), .ini files (to add to Skyrim.ini later) and all your mod assets.
 
 ![](https://i.imgur.com/2qJuC74.png)
 
