@@ -112,11 +112,8 @@ Now simply search for .esl and rename the file to .esp.
 
 ![](https://i.imgur.com/6AF55zJ.png)
 
-- Now you can start the conversion process by following [this](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/3:-Converting-Mods-With-Skyrim-NX-Toolkit) guide. 
+# **You are complete with this section, the next page will show you how to convert your mods.**
 
-- When your conversion is all complete copy **ALL** your converted files and **EVERY** plugin to your Switch. Follow [this](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/4:-Installing-Mods-and-Tweaking-Your-.INI) guide on how to install mods.
-
-# **ENJOY! -NX-TOOLKIT TEAM**
 
 
 
