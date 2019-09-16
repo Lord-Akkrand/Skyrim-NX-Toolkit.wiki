@@ -106,7 +106,7 @@ Now simply search for .esl and rename the file to .esp.
 
 ![](https://i.imgur.com/2qJuC74.png)
 
-- Create a new folder in your toolkit directory (remember, make sure the name doesn't match any mod name).
+- Create a new folder in your Skyrim-NX-Toolkit directory (remember, make sure the name doesn't match any mod name).
 
 - Copy all the selected files to your toolkit directory.
 
