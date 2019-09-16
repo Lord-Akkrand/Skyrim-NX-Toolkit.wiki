@@ -14,7 +14,7 @@ The NX-TOOLKIT team is proud to announce that we've overcome the barrier of bein
 
 # **Step 1:**
 
-- Now that you have your blank .esp, lets add it to your mods directory so it shows up in MO2. Select "Open Mods folder", make a new folder and drop your .esp in there. Name your folder and .esp something **DIFFERENT** from your any of your other mods to avoid conflicts!
+- Now that you have your blank .esp, lets add it to your mods directory so it shows up in MO2. Select "Open Mods folder", make a new folder and drop your .esp in there. Name your folder and .esp something **DIFFERENT** from your your other mods to avoid conflicts!
 
 ![](https://i.imgur.com/P96hh7P.png)
 
