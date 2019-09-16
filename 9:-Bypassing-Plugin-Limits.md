@@ -42,7 +42,7 @@ Now simply search for .esl and rename the file to .esp.
 
 ![](https://i.imgur.com/mZ9IWKw.png)
 
-- Select the + sign and locate SSEEdit.exe.
+- Select the + sign and locate SSEEdit.exe, select "OK".
 
 ![](https://i.imgur.com/9HyWbSo.png)
 
