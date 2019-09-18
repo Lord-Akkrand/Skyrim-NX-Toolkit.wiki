@@ -5,7 +5,9 @@ Thanks to Waldy we now have a GUI that will create your directory paths and conf
 **NXMODHELPER IS NOT UPDATED TO REFLECT THE NEW CHANGES, FOLLOW WHATS STATED BELOW**
 
 - If you are bypassing the plugin limit, manually add your blank .esp (master .esp) to your Skyrim.ini.
+
 ![](https://i.imgur.com/55TkyWw.png)
+
 - **DO NOT** select anything inside of "Mod Order".
 - Select everything in "BSA Files".
 - When NXModHelper creates your new output path, make sure to copy over all of your .esm and .esp plugins into `\Output\atmosphere\titles\01000A10041EA000\romfs\Data`
