@@ -1,6 +1,6 @@
 **Installing Mods:**
 
-Thanks to Waldy we now have a GUI that will create your directory paths and configure .ini files. His tool is very straight forward and instructions are provided on his Nexus page. Download [here](https://www.nexusmods.com/skyrimnintendoswitch/mods/94) and make sure to endorse!
+Thanks to Waldy we now have a GUI that will create your directory paths. His tool is very straight forward and instructions are provided on his Nexus page. Download [here](https://www.nexusmods.com/skyrimnintendoswitch/mods/94) and make sure to endorse!
 
 **NXMODHELPER IS NOT UPDATED TO REFLECT THE NEW CHANGES, FOLLOW WHATS STATED BELOW**
 
