@@ -5,7 +5,7 @@
 
 - [Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194).
 
-# **Step 2:**
+# **Step 1:**
 
 - Ensure that all .esl plugins are renamed to .esp. Follow the images below for easy steps.
 
@@ -23,7 +23,7 @@ Now simply search for .esl and rename the file to .esp.
 
 - **After refreshing make sure to enable your .esp on the right panel!**
 
-# **Step 3:** 
+# **Step 2:** 
 
 - Locate your Mod Organizer 2 drop down and select edit.
 
