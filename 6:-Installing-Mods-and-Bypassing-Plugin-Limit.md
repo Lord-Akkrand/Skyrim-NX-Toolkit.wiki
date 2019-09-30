@@ -51,7 +51,7 @@
 
 ![](https://i.imgur.com/irbVsAm.png)
 
--`Skyrim.ini` will always be used, only 1 of the other "language" `.ini` will be used. If your game is set to English you will use `Skyrim_en.ini`. If its set to Spanish for example, you will use `Skyrim_es.ini`. 
+- `Skyrim.ini` will always be used, only 1 of the other "language" `.ini` will be used. If your game is set to English you will use `Skyrim_en.ini`. If its set to Spanish for example, you will use `Skyrim_es.ini`. 
 
 - For this segment we will assume English, so we will be using `Skyrim.ini` and `Skyrim_en.ini`. Open both files with Notepad++.
 
