@@ -2,7 +2,13 @@
 - [Notepad++](https://notepad-plus-plus.org/downloads/). 
 - [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!nxc0SITC!FushZzx-wYJTYc_Z7MA_bXaViYOy-hFu9dx2g-1wnvM). Extract this somewhere safe.
 
-# **Configuring your Plugins load order file:**
+# **Moving your converted mods:**
+
+- After extracting `Skyrim INIs and Plugin Bypass Patch` locate `_ConvertedAndPacked` inside of your toolkit. Move all the contents inside that folder to `atmosphere\titles\01000A10041EA000\romfs\Data` (.esp, .esm, .ini, .bsa files).
+
+![](https://i.imgur.com/s7qlxnI.png)
+
+# **Configuring your Plugins file:**
 
 - Ensure that your plugins are enabled and sorted. Utilize the sort button and tweak the load order if you need to.
 
@@ -36,4 +42,7 @@
 
 ![](https://i.imgur.com/irbVsAm.png)
 
+
 # **Configuring your .INIs:**
+
+- Inside of `atmosphere\titles\01000A10041EA000\romfs` you will notice many .INI files. `Skyrim.ini` is where we load 
