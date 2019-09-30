@@ -3,7 +3,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 # **DISCLAIMER:**
 **ENSURE THAT YOUR SKYRIM SE DIRECTORY ON PC IS CLEAN, I SUGGEST TO MAKE A SEPARATE INSTALL OF SKYRIM SE JUST FOR YOUR SWITCH MODDING NEEDS. FAILURE TO DO THIS WILL RESULTS IN OTHER MOD FRAGMENTS, SKSE, SCRIPTS, ETC MESSING UP YOUR LOAD ORDER.**
 
-# **Step 1, exporting your load order:**
+# **Exporting your load order:**
 
 - Use Mod Organizer 2's "Explore Virtual Folder".
 
@@ -19,7 +19,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 ![](https://i.imgur.com/6AF55zJ.png)
 
-# **Step 2, converting your mods to Switch format:**
+# **Converting your mods to Switch format:**
 
 - Open up command prompt, type `CD` to change directory to the toolkit. Example: `CD D\ C:\Users\Michael\Desktop\Toolkit`.
 
