@@ -61,6 +61,6 @@
 
 **EXAMPLE:** `sResourceArchiveList=Skyrim - Misc.bsa, Skyrim - Shaders.bsa, Skyrim - Interface.bsa, Skyrim - Animations.bsa, Skyrim - Meshes0.bsa, Skyrim - Meshes1.bsa, Skyrim - Sounds.bsa, MrRobot - Animations.bsa, MrRobot - Meshes0.bsa, MrRobot - Meshes1.bsa, MrRobot.bsa`
 
-- Inside of `Skyrim_en.ini` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`.
+- Inside of `Skyrim_en.ini` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
 **EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
