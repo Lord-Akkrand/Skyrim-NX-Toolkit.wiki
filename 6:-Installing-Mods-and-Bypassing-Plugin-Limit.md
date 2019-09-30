@@ -36,7 +36,7 @@
 
 ![](https://i.imgur.com/vqGzPPM.png)
 
-- Name the file `Plugins`**(THIS IS CASE SENSITIVE)** and remove the .txt extension. Select the drop down and select `All types (*.*)`.
+- Name the file `Plugins`**(THIS IS CASE SENSITIVE)** and **remove the .txt extension**. Select the drop down and select `All types (*.*)`.
 
 ![](https://i.imgur.com/4HbK2iZ.png)
 
