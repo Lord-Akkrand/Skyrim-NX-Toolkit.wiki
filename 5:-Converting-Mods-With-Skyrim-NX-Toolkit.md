@@ -9,7 +9,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 ![](https://i.imgur.com/nThuDaL.png)
 
-- Select all of your .esm/.esp (**EXCEPT Skyrim.esm, Update.esm, Dawnguard.esm, HearthFires.esm and Dragonborn.esm**), .ini files (to add to Skyrim.ini later) and all your mod assets.
+- Select all of your .ESM/.ESP (**EXCEPT Skyrim.ESM, Update.ESM, Dawnguard.ESM, HearthFires.ESM and Dragonborn.ESM**), .INI files (to add to Skyrim.INI later) and all your mod assets.
 
 ![](https://i.imgur.com/2qJuC74.png)
 
