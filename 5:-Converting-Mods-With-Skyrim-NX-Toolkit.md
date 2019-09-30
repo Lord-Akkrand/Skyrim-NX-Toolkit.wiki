@@ -32,4 +32,3 @@ You're done converting your PC mod to Switch format.
 **Optional: How to convert FNIS based mods:**
 - [YouTube Tutorial](https://www.youtube.com/watch?v=YG-yTRiOGyM) - Converting Flower Girls and Amorous Adventures.
 
-# **We are now complete with this section, the next page will guide you to installing your mods.**
