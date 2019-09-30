@@ -75,4 +75,4 @@
 
 # **Moving everything to your Switch:**
 
-- Mount or Switch or your SD card and drag your `Atmosphere` folder to the root of your SD card. You're done!
+- Mount your Switch or your SD card and drag your `Atmosphere` folder that you've been working on to the root of your SD card. You're done!
