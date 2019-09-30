@@ -45,4 +45,18 @@
 
 # **Configuring your .INIs:**
 
-- Inside of `atmosphere\titles\01000A10041EA000\romfs` you will notice many .INI files. `Skyrim.ini` is where we load 
+- Inside of `atmosphere\titles\01000A10041EA000\romfs` you will notice many .INI files, this is how the game loads your .BSA assets and other configurations. 
+
+![](https://i.imgur.com/irbVsAm.png)
+
+-`Skyrim.ini` will always be used, only 1 of the other "language" `.ini` will be used. If your game is set to English you will use `Skyrim_en.ini`. If its set to Spanish for example, you will use `Skyrim_es.ini`. For this segment we will assume English, so we will be using `Skyrim.ini` and `Skyrim_en.ini`. Open both files with Notepad++.
+
+![](https://i.imgur.com/NTzeVJa.png)
+
+- Go back to `atmosphere\titles\01000A10041EA000\romfs\Data` right click and sort by `Type`. Locate all your .BSA files.
+
+![](https://i.imgur.com/Q4YpVC9.png)
+
+- Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.bsa (whatever you named your mod), - Meshes.bsa, - Animations.bsa, - Sounds.bsa into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .bsa. The last .bsa in this line should not have a `,`
+
+**EXAMPLE: `sResourceArchiveList=Skyrim - Misc.bsa, Skyrim - Shaders.bsa, Skyrim - Interface.bsa, Skyrim - Animations.bsa, Skyrim - Meshes0.bsa, Skyrim - Meshes1.bsa, Skyrim - Sounds.bsa, MrRobot - Animations.bsa, MrRobot - Meshes0.bsa, MrRobot - Meshes1.bsa, MrRobot.bsa`**
