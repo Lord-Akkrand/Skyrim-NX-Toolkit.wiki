@@ -40,10 +40,9 @@
 
 ![](https://i.imgur.com/4HbK2iZ.png)
 
-- Locate your `Skyrim INIs and Plugin Bypass Patch` folder that you extracted at the beginning of this guide and save `Plugins` to `atmosphere\titles\01000A10041EA000\romfs`.
+- Locate your `atmosphere` folder that you extracted at the beginning of this guide and save `Plugins` to `atmosphere\titles\01000A10041EA000\romfs`.
 
 ![](https://i.imgur.com/irbVsAm.png)
-
 
 # **Configuring your .INIs:**
 
