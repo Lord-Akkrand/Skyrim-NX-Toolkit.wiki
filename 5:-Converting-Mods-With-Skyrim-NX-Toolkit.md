@@ -21,7 +21,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 # **Converting your mods to Switch format:**
 
-- Open up command prompt, type `CD` to change directory to the toolkit. Example: `CD D\ C:\Users\Michael\Desktop\Toolkit`.
+- Open up command prompt, type `CD` to change directory to the toolkit. Example: `cd /d C:\Users\Michael\Desktop\Toolkit`.
 
 - Then type convert_mod and enter the name of the folder you want to convert. Example: `convert_mod ThisIsMyMod`.
 
