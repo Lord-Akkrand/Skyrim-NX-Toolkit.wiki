@@ -13,7 +13,7 @@ PC mods can be converted to the Switch utilizing the toolkit, everything can be 
 
 ![](https://i.imgur.com/2qJuC74.png)
 
-- Create a new folder in your Skyrim-NX-Toolkit directory (Keep this folder name short in text).
+- Create a new folder in your Skyrim-NX-Toolkit directory (keep this folder name short in text).
 
 - Copy all the selected files to your toolkit directory.
 
