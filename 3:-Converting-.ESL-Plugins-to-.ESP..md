@@ -1,4 +1,4 @@
-**The switch cannot read .esl formats, if your load order contains any .esl files they need to be converted to .esp. If you don't have any .esl you can skip to the next page.**
+**The Switch version of Skyrim cannot read .esl formats, if your load order contains any .esl files they need to be converted to .esp. If you don't have any .esl you can skip to the next page.**
 
 # **Requirements:**
 - [SSEEdit](https://www.nexusmods.com/skyrimspecialedition/mods/164).
