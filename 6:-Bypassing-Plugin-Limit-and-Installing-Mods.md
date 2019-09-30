@@ -72,7 +72,7 @@
 
 **EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
 
-- Go to `atmosphere\titles\01000A10041EA000\romfs` and locate all your .INI files, open them up and manually add/edit them to your Skyrim.ini.
+- Go to `atmosphere\titles\01000A10041EA000\romfs` and locate all your .INI files, open them up and manually add/edit them to your `Skyrim.ini`. Feel free to delete them after you add them to `Skyrim.ini`.
 
 ![](https://i.imgur.com/bWNHSq3.png)
 
