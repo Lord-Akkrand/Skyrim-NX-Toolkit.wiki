@@ -1,9 +1,9 @@
 PC mods can be converted to the Switch utilizing the toolkit, everything can be converted with the exception of some 64 bit animations (Skyrim SE animations). If a Skyrim SE animation does not convert then download the Skyrim Legendary Edition version of the mod, extract the animations and add it to your Skyrim SE mod. **SKSE will never be supported.**
 
-# **Step 1, exporting your load order:**
-
 # **DISCLAIMER:**
 **ENSURE THAT YOUR SKYRIM SE DIRECTORY ON PC IS CLEAN, I SUGGEST TO MAKE A SEPARATE INSTALL OF SKYRIM SE JUST FOR YOUR SWITCH MODDING NEEDS. FAILURE TO DO THIS WILL RESULTS IN OTHER MOD FRAGMENTS, SKSE, SCRIPTS, ETC MESSING UP YOUR LOAD ORDER.**
+
+# **Step 1, exporting your load order:**
 
 - Use Mod Organizer 2's "Explore Virtual Folder".
 
