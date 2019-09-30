@@ -10,7 +10,7 @@
 
 - Inside of Mod Organizer 2 go to your profile.
 
-![](https://imgur.com/gHSUV7V)
+![](https://i.imgur.com/gHSUV7V.png)
 
 - Locate plugins.txt and open it up with Notepad++.
 
