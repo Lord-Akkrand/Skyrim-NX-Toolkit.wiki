@@ -59,7 +59,7 @@
 
 - Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.bsa (whatever you named your mod), - Meshes.bsa, - Animations.bsa, - Sounds.bsa` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .bsa. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
-- **Also add your - Animations.bsa to `sArchiveToLoadInMemoryList=`.
+- **Also add your - Animations.bsa to `sArchiveToLoadInMemoryList=`**.
 
 **EXAMPLE:** `sResourceArchiveList=Skyrim - Misc.bsa, Skyrim - Shaders.bsa, Skyrim - Interface.bsa, Skyrim - Animations.bsa, Skyrim - Meshes0.bsa, Skyrim - Meshes1.bsa, Skyrim - Sounds.bsa, MrRobot - Animations.bsa, MrRobot - Meshes0.bsa, MrRobot - Meshes1.bsa, MrRobot.bsa`
 
