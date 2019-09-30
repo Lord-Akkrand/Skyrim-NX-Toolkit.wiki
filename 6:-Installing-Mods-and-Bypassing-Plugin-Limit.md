@@ -6,7 +6,7 @@
 
 - After extracting `Skyrim INIs and Plugin Bypass Patch` you will have a folder name `atmosphere` with sub folders inside.
 
-- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\titles\01000A10041EA000\romfs\Data` (.esp, .esm, .ini, .bsa files).
+- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\titles\01000A10041EA000\romfs\Data` (.ESP, .ESM, .INI, .bsa files).
 
 ![](https://i.imgur.com/s7qlxnI.png)
 
@@ -50,9 +50,9 @@
 
 ![](https://i.imgur.com/irbVsAm.png)
 
-- `Skyrim.ini` will always be used, only 1 of the other "language" `.ini` will be used. If your game is set to English you will use `Skyrim_en.ini`. If its set to Spanish for example, you will use `Skyrim_es.ini`. 
+- `Skyrim.INI` will always be used, only 1 of the other "language" `.INI` will be used. If your game is set to English you will use `Skyrim_en.INI`. If its set to Spanish for example, you will use `Skyrim_es.INI`. 
 
-- For this segment we will assume English, so we will be using `Skyrim.ini` and `Skyrim_en.ini`. Open both files with Notepad++.
+- For this segment we will assume English, so we will be using `Skyrim.INI` and `Skyrim_en.INI`. Open both files with Notepad++.
 
 ![](https://i.imgur.com/NTzeVJa.png)
 
@@ -60,7 +60,7 @@
 
 ![](https://i.imgur.com/Q4YpVC9.png)
 
-- Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.bsa (whatever you named your mod), - Meshes.bsa, - Animations.bsa, - Sounds.bsa` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .bsa. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
+- Inside of `Skyrim.INI` you are going to ADD your `ModNameExample.bsa (whatever you named your mod), - Meshes.bsa, - Animations.bsa, - Sounds.bsa` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .bsa. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
 - **Also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList=`**.
 
@@ -68,7 +68,7 @@
 
 **EXAMPLE 2:** `sArchiveToLoadInMemoryList=Skyrim - Animations.bsa, MrRobot - Animations.bsa`
 
-- Inside of `Skyrim_en.ini` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
+- Inside of `Skyrim_en.INI` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
 **EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
 
