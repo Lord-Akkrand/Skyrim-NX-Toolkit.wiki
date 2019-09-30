@@ -63,7 +63,7 @@
 
 **EXAMPLE 1:** `sResourceArchiveList=Skyrim - Misc.bsa, Skyrim - Shaders.bsa, Skyrim - Interface.bsa, Skyrim - Animations.bsa, Skyrim - Meshes0.bsa, Skyrim - Meshes1.bsa, Skyrim - Sounds.bsa, MrRobot - Animations.bsa, MrRobot - Meshes0.bsa, MrRobot - Meshes1.bsa, MrRobot.bsa`
 
-**EXAMPLE 2:**`sArchiveToLoadInMemoryList=Skyrim - Animations.bsa, MrRobot - Animations.bsa`
+**EXAMPLE 2: **`sArchiveToLoadInMemoryList=Skyrim - Animations.bsa, MrRobot - Animations.bsa`
 
 - Inside of `Skyrim_en.ini` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
