@@ -26,4 +26,3 @@ We are limited to space on our SD cards, this method here will do 2 things for y
 
 - Once you've finished your load order you will see all your .esm, .esp and .esl files on the right hand side, select the SORT button to allow LOOT to organize your .esm, .esp and .esl files in the best order.
 
-# **We are now complete with this section, move on to the next page.**
