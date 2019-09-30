@@ -68,3 +68,7 @@
 - Inside of `Skyrim_en.ini` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .bsa in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
 **EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
+
+# **Moving everything to your Switch:**
+
+- Mount or Switch or your SD card and drag your `Atmosphere` folder to the root of your SD card. You're done!
