@@ -60,17 +60,17 @@
 
 ![](https://i.imgur.com/Q4YpVC9.png)
 
-- Inside of `Skyrim.INI` you are going to ADD your `ModNameExample.BSA (whatever you named your mod), - Meshes.BSA, - Animations.BSA, - Sounds.BSA` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .BSA. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
+- Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.BSA (whatever you named your mod), - Meshes.BSA, - Animations.BSA, - Sounds.BSA` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .BSA. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
-- **Also add your `- Animations.BSA` to `sArchiveToLoadInMemoryList=`**.
+- **Also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList=`**.
 
-**EXAMPLE 1:** `sResourceArchiveList=Skyrim - Misc.BSA, Skyrim - Shaders.BSA, Skyrim - Interface.BSA, Skyrim - Animations.BSA, Skyrim - Meshes0.BSA, Skyrim - Meshes1.BSA, Skyrim - Sounds.BSA, MrRobot - Animations.BSA, MrRobot - Meshes0.BSA, MrRobot - Meshes1.BSA, MrRobot.BSA`
+**EXAMPLE 1:** `sResourceArchiveList=Skyrim - Misc.bsa, Skyrim - Shaders.bsa, Skyrim - Interface.bsa, Skyrim - Animations.bsa, Skyrim - Meshes0.bsa, Skyrim - Meshes1.bsa, Skyrim - Sounds.bsa, MrRobot - Animations.bsa, MrRobot - Meshes0.bsa, MrRobot - Meshes1.bsa, MrRobot.bsa`
 
-**EXAMPLE 2:** `sArchiveToLoadInMemoryList=Skyrim - Animations.BSA, MrRobot - Animations.BSA`
+**EXAMPLE 2:** `sArchiveToLoadInMemoryList=Skyrim - Animations.bsa, MrRobot - Animations.bsa`
 
-- Inside of `Skyrim_en.INI` you are going to ADD your `- Textures, - Voices` to `sResourceArchiveList2=`. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
+- Inside of `Skyrim_en.ini` you are going to ADD your `- Textures.bsa, - Voices.bsa` to `sResourceArchiveList2=`. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
-**EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.BSA, Skyrim - Voices_en1.BSA, Skyrim - Textures0.BSA, Skyrim - Textures1.BSA, Skyrim - Textures2.BSA, Skyrim - Textures3.BSA, Skyrim - Textures4.BSA, Skyrim - Textures5.BSA, MrRobot - Textures0.BSA, MrRobot - Textures1.BSA, MrRobot - Textures2.BSA, MrRobot - Voices.BSA, MrRobot - Textures3.BSA`
+**EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
 
 # **Moving everything to your Switch:**
 
