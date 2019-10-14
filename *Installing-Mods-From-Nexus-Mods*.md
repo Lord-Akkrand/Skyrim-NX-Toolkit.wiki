@@ -4,7 +4,7 @@
 
 # **Adding your mods to LayeredFS**
 
-- After you download your mods from Nexus, add all the files to `atmosphere\titles\01000A10041EA000\romfs\Data`.
+- Locate your `atmosphere` folder that you extracted at the beginning of this guide and locate `atmosphere\titles\01000A10041EA000\romfs\Data`. Drag and drop all your mods that you downloaded from Nexus into this folder.
 
 ![](https://i.imgur.com/s7qlxnI.png)
 
