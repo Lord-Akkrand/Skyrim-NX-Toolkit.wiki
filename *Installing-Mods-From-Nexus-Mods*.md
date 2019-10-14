@@ -6,6 +6,8 @@
 
 - Locate your `atmosphere` folder that you extracted at the beginning of this guide and locate `Plugins` inside of `atmosphere\titles\01000A10041EA000\romfs`.
 
+- Right click `Plugins` and open it up with Notepad++, **do not use any other file editor!**
+
 ![](https://i.imgur.com/irbVsAm.png)
 
 # **Configuring your .INIs:**
