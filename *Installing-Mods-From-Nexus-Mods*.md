@@ -4,7 +4,7 @@
 
 # **Configuring your Plugins file:**
 
-- Locate your `atmosphere` folder that you extracted at the beginning of this guide and save locate `Plugins` inside of `atmosphere\titles\01000A10041EA000\romfs`.
+- Locate your `atmosphere` folder that you extracted at the beginning of this guide and locate `Plugins` inside of `atmosphere\titles\01000A10041EA000\romfs`.
 
 ![](https://i.imgur.com/irbVsAm.png)
 
