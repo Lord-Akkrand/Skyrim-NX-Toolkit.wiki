@@ -38,7 +38,7 @@
 
 ![](https://i.imgur.com/Q4YpVC9.png)
 
-- Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.BSA (whatever you named your mod), - Meshes.BSA, - Animations.BSA, - Sounds.BSA` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .BSA. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
+- Inside of `Skyrim.ini` you are going to ADD your `ModNameExample.BSA (this is the .BSA that does not have a - after it), - Meshes.BSA, - Animations.BSA, - Sounds.BSA` into the line called `sResourceArchiveList=`. Make sure to follow the same pattern as the original .BSA. **The last .BSA in this line should not have a `,` also make sure that everything is on ONE line, do not hit enter.**
 
 - **Also add your `- Animations.bsa` to `sArchiveToLoadInMemoryList=`**.
 
