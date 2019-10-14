@@ -6,7 +6,7 @@
 
 - After extracting `Skyrim INIs and Plugin Bypass Patch` you will have a folder name `atmosphere` with sub folders inside.
 
-- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\titles\01000A10041EA000\romfs\Data` (.ESP, .ESM, .INI, .BSA files).
+- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\titles\01000A10041EA000\romfs\Data` **(.ESP, .ESM, .INI, .BSA files)**.
 
 ![](https://i.imgur.com/s7qlxnI.png)
 
