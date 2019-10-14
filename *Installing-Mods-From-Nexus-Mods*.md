@@ -6,9 +6,15 @@
 
 - Locate your `atmosphere` folder that you extracted at the beginning of this guide and locate `Plugins` inside of `atmosphere\titles\01000A10041EA000\romfs`.
 
+![](https://i.imgur.com/irbVsAm.png)
+
 - Right click `Plugins` and open it up with Notepad++, **do not use any other file editor!**
 
-![](https://i.imgur.com/irbVsAm.png)
+![](https://i.imgur.com/XtztVBM.png)
+
+- Inside of `Plugins` you will find an example on how to list your mods, make sure to follow proper load orders! For example, make sure to load your patches AFTER your main mod. **Delete or replace the 2 examples with your own mods.**
+
+![](https://i.imgur.com/uCVjMXO.png)
 
 # **Configuring your .INIs:**
 
