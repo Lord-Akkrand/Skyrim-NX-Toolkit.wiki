@@ -2,6 +2,12 @@
 - [Notepad++](https://notepad-plus-plus.org/downloads/). 
 - [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!v9VViSiQ!7iiUx0zGbfK7Iuf02FMPLHu6NqPIJwxYlvF0k8YcVf4). **(Extract this somewhere safe)**.
 
+# **Adding your mods to LayeredFS**
+
+- After you download your mods from Nexus, add all the files to `atmosphere\titles\01000A10041EA000\romfs\Data`.
+
+![](https://i.imgur.com/s7qlxnI.png)
+
 # **Configuring your Plugins file:**
 
 - Locate your `atmosphere` folder that you extracted at the beginning of this guide and locate `Plugins` inside of `atmosphere\titles\01000A10041EA000\romfs`.
