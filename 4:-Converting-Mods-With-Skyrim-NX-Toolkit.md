@@ -35,7 +35,9 @@ You're done converting your PC mod to Switch format.
 - [YouTube Tutorial](https://www.youtube.com/watch?v=YG-yTRiOGyM) - Converting Flower Girls and Amorous Adventures.
 
 **How to convert USSEP:**
-- To convert [USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266), download [USLEEP](https://www.nexusmods.com/skyrim/mods/71214) and take the animations inside of the `behavior` folder (.HKX files) and move it over to the USSEP folder. Then convert mod as usual. Use [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/) to extract the .BSA file.
+- To convert [USSEP](https://www.nexusmods.com/skyrimspecialedition/mods/266), download [USLEEP](https://www.nexusmods.com/skyrim/mods/71214) and take the animations inside of the `behavior` folder (.HKX files) and move it over to the USSEP folder. Then convert mod as usual. 
+
+- Use [BAE](https://www.nexusmods.com/skyrimspecialedition/mods/974/) to extract the .BSA file.
 
 ![](https://i.imgur.com/eslbfFE.png)
 
