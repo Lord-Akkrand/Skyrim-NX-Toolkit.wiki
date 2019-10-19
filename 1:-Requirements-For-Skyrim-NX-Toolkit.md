@@ -7,8 +7,8 @@ The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-
 There are further external tools that the toolkit will attempt to download if you don't have them in the `Utilities` directory, or that you must source yourself.
 These tools are:
 - `nvddsinfo.exe` <https://github.com/castano/nvidia-texture-tools/releases>
-- `textconv.exe` <https://github.com/Microsoft/DirectXTex/releases>
-- `texdiag.exe` <https://github.com/Microsoft/DirectXTex/releases>
+- `textconv.exe` <https://github.com/microsoft/DirectXTex/releases/tag/feb2019>
+- `texdiag.exe` <https://github.com/microsoft/DirectXTex/releases/tag/feb2019>
 - `HavocBehaviourPostProcess.exe` is available from the Bethesda Creation Kit.  
 **This is necessary to convert any mod that has animations in it. If you have the CK, you need to copy `Tools\HavokBehaviorPostProcess\HavocBehaviourPostProcess.exe` to the `Utilities` directory in the Skyrim-NX-Toolkit.**
 
