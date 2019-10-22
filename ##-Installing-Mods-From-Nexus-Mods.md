@@ -2,7 +2,7 @@
 
 - [Converted Switch mods from Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch).
 - [Notepad++](https://notepad-plus-plus.org/downloads/). 
-- [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!axdRRSAD!E1dIPZUeYQTjm-NeVRcVChHrjP_l40De3rPIf7JTGc0). **(Extract this somewhere safe and make sure Skyrim is updated or this will not work)**.
+- [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!axdRRSAD!E1dIPZUeYQTjm-NeVRcVChHrjP_l40De3rPIf7JTGc0). **(Extract this somewhere safe and make sure Skyrim is updated or the patch wont work)**.
 
 # **Adding your mods to LayeredFS**
 
