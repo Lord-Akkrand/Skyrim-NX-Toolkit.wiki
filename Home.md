@@ -6,7 +6,7 @@
 
 - A Nintendo Switch with Atmosphère CFW in LayeredFS Mode, utilize [this](https://guide.sdsetup.com/) guide
 
-- A legitimate copy of Skyrim on your Nintendo Switch. Either physical or digital, it doesn't matter
+- A legitimate copy of Skyrim on your Nintendo Switch on the **newest update**. Either physical or digital, it doesn't matter
 
 **For ported and converted mods:**
 
