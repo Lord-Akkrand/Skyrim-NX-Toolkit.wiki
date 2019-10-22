@@ -1,6 +1,6 @@
 # **Requirements:**
 - [Notepad++](https://notepad-plus-plus.org/downloads/). 
-- [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!axdRRSAD!E1dIPZUeYQTjm-NeVRcVChHrjP_l40De3rPIf7JTGc0). **(Extract this somewhere safe)**.
+- [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!axdRRSAD!E1dIPZUeYQTjm-NeVRcVChHrjP_l40De3rPIf7JTGc0). **(Extract this somewhere safe and make sure Skyrim is on `Ver: 1.1.14.534571` update)**.
 
 # **Moving your converted mods:**
 
