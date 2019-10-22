@@ -25,9 +25,11 @@
 
 # **How do I fix the infinite load screen issue?**
 
+- _If using USSEP and a children overhaul mod that has not been updated by the author it will cause infinite loads._
 - _Disable auto save when fast traveling in your game settings._
-- _You might have too many plugins merged together (.esm, .esp, .esl). I recommend you split your merges up into categories and refrain from merging big mods like Legacy of the Dragonborn_
-- _You have mods with a lot of scripts, lighten up your load order with less script intensive mods. You can also try to open `Skyrim.ini` and set `fPostLoadUpdateTimeMS=500.0` to `fPostLoadUpdateTimeMS=2000.0` to allow scripts more time to load._
+
+# **Why is my game lagging when I'm around a lot of trees?**
+- _There is a bug in the game engine, the more plugins you have the more lag you will suffer when you're in a area full of trees._
 - _Overclocking your Switch can help with this issue. Download [SysClk](https://github.com/retronx-team/sys-clk/releases) and [SysClkEditor](https://github.com/SunTheCourier/sys-clk-Editor/releases)_
 
 
