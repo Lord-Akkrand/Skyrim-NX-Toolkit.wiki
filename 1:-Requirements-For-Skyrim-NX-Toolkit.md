@@ -2,7 +2,7 @@ Skyrim NX Toolkit requires Windows.
 
 [Official Releases](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/releases) of the Skyrim NX Toolkit require [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](https://www.microsoft.com/en-gb/download/details.aspx?id=8328) and [Microsoft Visual C++ Redistributable 2019](https://aka.ms/vs/16/release/VC_redist.x64.exe).
 
-The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-date, however it requires [Python 3.x](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. It's bleeding edge, so therefore may have issues. When installing Python make sure to select the option **"ADD TO PATH"**.
+The [repo](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit) can be more up-to-date, however it requires [Python 3.x](https://www.python.org/downloads/) since it hasn't been packaged into an exe using PyInstaller. It's bleeding edge, so therefore may have issues. **When installing Python make sure to select the option "ADD TO PATH"**.
 
 There are further external tools that the toolkit will attempt to download if you don't have them in the `Utilities` directory, or that you must source yourself.
 These tools are:
