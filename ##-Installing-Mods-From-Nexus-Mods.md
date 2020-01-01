@@ -1,5 +1,6 @@
 # **Requirements:**
 
+- [Atmosphère 0.10.0 or newer.](https://github.com/Lord-Akkrand/Skyrim-NX-Toolkit/wiki/%23%23-Installing-Mods-From-Nexus-Mods/_edit)
 - [Converted Switch mods from Nexus Mods](https://www.nexusmods.com/skyrimnintendoswitch).
 - [Notepad++](https://notepad-plus-plus.org/downloads/). 
 - [Skyrim INIs and Plugin Bypass Patch](https://mega.nz/#!axdRRSAD!E1dIPZUeYQTjm-NeVRcVChHrjP_l40De3rPIf7JTGc0). **(Extract this somewhere safe and make sure Skyrim is on `Ver: 1.1.14.534571` update)**.
