@@ -7,7 +7,7 @@
 
 - After extracting `Skyrim INIs and Plugin Bypass Patch` you will have a folder name `atmosphere` with sub folders inside.
 
-- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\titles\01000A10041EA000\romfs\Data` **(.ESP, .ESM, .INI, .BSA files)**.
+- Locate `_ConvertedAndPacked` inside of your toolkit and move all the contents inside `_ConvertedAndPacked` to `atmosphere\contents\01000A10041EA000\romfs\Data` **(.ESP, .ESM, .INI, .BSA files)**.
 
 ![](https://i.imgur.com/s7qlxnI.png)
 
@@ -41,13 +41,13 @@
 
 ![](https://i.imgur.com/4HbK2iZ.png)
 
-- Locate your `atmosphere` folder that you extracted at the beginning of this guide and save `Plugins` to `atmosphere\titles\01000A10041EA000\romfs`.
+- Locate your `atmosphere` folder that you extracted at the beginning of this guide and save `Plugins` to `atmosphere\contents\01000A10041EA000\romfs`.
 
 ![](https://i.imgur.com/irbVsAm.png)
 
 # **Configuring your .INIs:**
 
-- Inside of `atmosphere\titles\01000A10041EA000\romfs` you will notice many .INI files, this is how the game loads your .BSA assets and other configurations. 
+- Inside of `atmosphere\contents\01000A10041EA000\romfs` you will notice many .INI files, this is how the game loads your .BSA assets and other configurations. 
 
 ![](https://i.imgur.com/irbVsAm.png)
 
@@ -57,7 +57,7 @@
 
 ![](https://i.imgur.com/NTzeVJa.png)
 
-- Go back to `atmosphere\titles\01000A10041EA000\romfs\Data` right click and sort by `Type`. Locate all your .BSA files.
+- Go back to `atmosphere\contents\01000A10041EA000\romfs\Data` right click and sort by `Type`. Locate all your .BSA files.
 
 ![](https://i.imgur.com/Q4YpVC9.png)
 
@@ -73,7 +73,7 @@
 
 **EXAMPLE:** `sResourceArchiveList2=Skyrim - Voices_en0.bsa, Skyrim - Voices_en1.bsa, Skyrim - Textures0.bsa, Skyrim - Textures1.bsa, Skyrim - Textures2.bsa, Skyrim - Textures3.bsa, Skyrim - Textures4.bsa, Skyrim - Textures5.bsa, MrRobot - Textures0.bsa, MrRobot - Textures1.bsa, MrRobot - Textures2.bsa, MrRobot - Voices.bsa, MrRobot - Textures3.bsa`
 
-- Go to `atmosphere\titles\01000A10041EA000\romfs\Data` and locate all your .INI files, open them up and manually merge them into `Skyrim.ini`. Merge each entry under their respective block (i.e: `[General]`, `[Actor]`, etc) in `Skyrim.ini`. Create the block if not there. Feel free to delete them after you add them to `Skyrim.ini`.
+- Go to `atmosphere\contents\01000A10041EA000\romfs\Data` and locate all your .INI files, open them up and manually merge them into `Skyrim.ini`. Merge each entry under their respective block (i.e: `[General]`, `[Actor]`, etc) in `Skyrim.ini`. Create the block if not there. Feel free to delete them after you add them to `Skyrim.ini`.
 
 ![](https://i.imgur.com/bWNHSq3.png)
 
